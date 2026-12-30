@@ -1,0 +1,233 @@
+# PAEditor - Türkçe
+
+LANGUAGE_NAME = Türkçe
+
+# COMMON
+OK = Tamam
+YES = Evet
+NO = Hayır
+APPLY = Uygula
+CANCEL = İptal
+CLOSE = Kapat
+SAVE = Kaydet
+CREATE = Oluştur
+LOAD = Yükle
+SET = Ayarla
+CHANGE = Değiştir
+DELETE = Sil
+RESET = Sıfırla
+SEARCH_PLACEHOLDER = Ara
+NOT_SELECTED = Seçilmedi
+ABSENT = Yok
+GRID_EMPTY = Kayıt yok
+
+# STARTUP
+LOAD_UI = Arayüz başlatılıyor
+LOAD_DONE = Hazır
+CRASH_TITLE = Hata raporu
+CRASH_REPORT = PAEditor önceki çalıştırmada çöktü. Hata raporu şuraya yazıldı:\n%1
+GAME_FILES_NOT_FOUND = Oyun dosyaları %1 içinde bulunamadı\n\ndata/gtasa: gtasa.img, gtasa.ide, player.img\nmodels: özel IMG, DFF, TXD, IFP, IDE\n\n%2
+
+# LANGUAGE
+LANGUAGE = Dil
+CHOOSE_LANGUAGE = Dil seçin
+LANGUAGE_RESTART = Dil yeniden başlatmadan sonra uygulanacak.\nŞimdi yeniden başlatılsın mı?
+
+# UPDATE
+CHECK_UPDATES = Güncellemeleri denetle
+UPDATE_TITLE = Güncelleme
+UPDATE = Güncelle
+LATER = Daha sonra
+UPDATE_AVAILABLE = %1 sürümü mevcut
+UPDATE_LATEST = En son sürüm yüklü: %1
+UPDATE_RELEASE_PAGE = Sürüm sayfası
+UPDATE_MANUAL_ONLY = Sürümde güncelleme dosyası yok. Sürüm sayfası tarayıcıda açılacak
+UPDATE_CHECK_FAILED = Güncellemeler denetlenemedi: %1
+UPDATE_FAILED = Güncelleme hatası: %1
+UPDATE_RENAME_FAILED = Çalıştırılabilir dosya değiştirilemedi. Uygulama klasörünün yazma iznini kontrol edin
+UPDATE_UNPACK_FAILED = Güncelleme arşivi açılamadı.
+
+# MENU
+PROJECT = Proje
+CREATE_MENU = Oluştur
+LOAD_MENU = Yükle
+CLOSE_PROJECT = Projeyi kapat
+EXPORT = Dışa aktar
+EXPORT_TOOLTIP = projects/export/<proje>.txt dosyasına aktar
+EXPORT_SKIN = Skin
+UNDO_TOOLTIP = Geri al (Ctrl+Z)
+REDO_TOOLTIP = Yinele (Ctrl+Y)
+
+# PROJECTS
+PROJECTS_TITLE = PAEditor projeleri
+CREATE_PROJECT = Proje oluştur
+LOAD_PROJECT = Proje yükle
+DATA_FOLDER = PAEditor veri klasörü
+DATA_FOLDER_HINT = projects klasörünü içeren klasör
+PROJECT_NAME = Proje adı
+PROJECT_NAME_PLACEHOLDER = Ad
+PROJECT_DETAILS = Nesne: %1  ·  skin %2  ·  %3
+PROJECT_LIST_EMPTY = Proje listesi boş
+REMOVE_FROM_LIST = Listeden kaldır
+ASK_REMOVE_PROJECT_FROM_LIST = “%1” listeden kaldırılsın mı? Proje dosyası korunacak.
+PROJECT_CLOSED = Geçerli proje kapatıldı
+NO_ACTIVE_PROJECT = Etkin proje yok
+NO_PROJECT_MESSAGE = “Proje” menüsünden proje oluşturun veya yükleyin
+
+# PROJECT ERRORS
+ENTER_PROJECT_NAME = Proje adını girin
+PROJECT_NAME_TOO_LONG = En fazla ad uzunluğu: %1 karakter
+PROJECT_NAME_CHARS = Yalnızca Latin harfleri, rakamlar ve _ kullanılabilir
+PROJECT_EXISTS = Bu adda bir proje zaten var
+PROJECT_FILE_NOT_FOUND = Proje dosyası bulunamadı
+PROJECT_FILE_WITH_NAME_NOT_FOUND = Bu adda bir proje dosyası bulunamadı
+PROJECT_FILE_BROKEN = Proje dosyası bulunamadı veya bozuk: %1
+CANNOT_OPEN = %1 açılamadı
+WRITE_FAILED = %1 yazılamadı
+EXPORTED = Veriler dışa aktarıldı: %1
+
+# ATTACH LIST
+ATTACH_LIST = Ek listesi
+ATTACH_LIST_INFO = Ctrl/Shift - birden fazla ek seç\nSağ tık - menü, Del - sil
+ADD_ATTACH = Ekle
+ATTACH_LIST_DELETE_ALL = Tümünü sil
+DUPLICATE_MENU = Çoğalt
+SYMMETRY_MENU = Simetri
+ADD_COMMENT_MENU = Yorum ekle
+EDIT_COMMENT_MENU = Yorumu düzenle
+
+# ATTACH PROPERTIES
+PROPERTIES_ATTACH_N = Ek %1 özellikleri
+PROPERTIES_ATTACH_NOT_SELECTED = Özellikler - ek seçilmedi
+OBJECT = Nesne
+BONE = Kemik
+OFFSET = Konum kaydırma
+ROTATION = Döndürme
+SCALE = Ölçek
+COLOR_N = Renk %1
+DEFAULT_COLOR = Varsayılan renk
+COMMENT = Yorum
+DRAG_TOOLTIP = Değiştirmek için basılı tutun. Shift/Ctrl + fare tekerleği - değeri değiştir.
+
+# EDITING
+EDIT = Düzenle
+EDIT_TOOLTIP = W / E / R - doğrudan moda geç
+MOVE = Taşı
+MODE_TOOLTIP = %1 (%2 veya %3)
+CHANGES_APPLIED = Değişiklikler uygulandı
+EDIT_CANCELED = Düzenleme iptal edildi
+
+# ATTACH MESSAGES
+ADD_COMMENT = Yorum ekle
+EDIT_COMMENT = Yorumu düzenle
+COMMENT_PROMPT = #%1 eki için yorum (en fazla %2 karakter)
+NO_ATTACH = Oluşturulmuş ek yok
+NO_FREE_SLOTS = Ek için boş yuva yok
+SELECT_OBJECT_FIRST = Önce bir nesne seçin
+SELECT_OBJECT_FIRST_PROPS = Nesneyi ayarlamak için ek özelliklerinden seçin
+DUPLICATED = Nesne çoğaltıldı
+NO_SLOT_FOR_DUPLICATE = Kopya için boş yuva yok
+NO_SLOT_FOR_SYMMETRY = Nesneyi aynalamak için bir yuva boşaltın
+MOVED_TO_BONE = Ek %1 kemiğine taşındı
+ASK_DELETE_ONE = Bu ek silinsin mi?
+ASK_DELETE_SELECTED = Seçili tüm ekler silinsin mi (%1)?
+ASK_DELETE_ALL = Tüm ekler silinsin mi?
+DELETED = Nesne silindi
+ALL_DELETED = Tüm ekler silindi
+
+# SYMMETRY
+SYMMETRY = Simetri
+SYMMETRY_HINT = Aynalanan kopya karşı kemiğe boş bir yuvaya yerleştirilir
+INVERT = Ters çevir
+ROTATION_ONLY = Yalnızca döndürme
+OFFSET_AND_ROTATION = Konum ve döndürme
+
+# MANUAL INPUT
+MANUAL_INPUT_TITLE = Virgülle ayrılmış elle giriş
+MANUAL_INPUT_HINT = Nesne, Kemik, fOffsetX, fOffsetY, fOffsetZ, fRotX, fRotY, fRotZ, fScaleX, fScaleY, fScaleZ, Color1, Color2
+ERR_NEED_OBJECT_BONE = En az gerekli: Nesne, Kemik
+ERR_INVALID_VALUE = Geçersiz değer: %1
+ERR_INVALID_BONE = Geçersiz kemik ID’si
+
+# OBJECTS
+OBJECTS = Nesneler
+OBJECT_MODEL = Nesne modeli
+OBJECT_BONE_INFO = Nesne %1, kemik: %2
+TAB_SPECIFY = Model belirt
+TAB_SAVED = Favoriler
+TAB_STANDARD = Standart
+TAB_MODELS = Models
+MY_LIST = Listem
+ADD_TO_LIST = Listeye ekle
+LIST_NAME_PLACEHOLDER = Listedeki ad
+SEARCH_ID_OR_MODEL = Ara: model ID’si veya adı
+SEARCH_MODEL_IDS = Model ID arama - IDEbase
+INVALID_OBJECT_MODEL = Nesne modeline izin verilmiyor
+INVALID_OBJECT_MODEL_SET = Geçersiz nesne modeli belirtildi
+OBJECT_MODEL_EXISTS = Bu ID’ye sahip bir nesne modeli zaten var
+MODEL_NOT_IN_IDE = %1 modeli IDE içinde bulunamadı
+
+# SKINS
+SKIN = Skin
+SKINS = Skinler
+SKIN_LIST = Skin listesi
+SKIN_TOOLTIP = Sağ tık - skini değiştir ve dışa aktar
+
+# COLORS
+COLORS = Renkler
+COLOR_LIST = Renk listesi
+PALETTE = Palet
+PALETTE_MENU = Palet
+HEX_CODE = HEX kodu (RRGGBB)
+PICK_FROM_SCREEN = Ekrandan al
+SAVE_COLOR_TO_LIST = Listeye kaydet
+COLOR_IN_LIST = Zaten listede
+REMOVE_COLOR = Nesneden rengi kaldır
+INVALID_HEX = Geçersiz HEX renk kodu
+COLOR_EXISTS = Bu HEX koduna sahip bir renk zaten var
+
+# ANIMATIONS
+ANIMATION = Animasyon
+ANIMATIONS = Animasyonlar
+ALL_SAMP_ANIMATIONS = Tüm SA-MP animasyonları
+ANIM_SEARCH_PLACEHOLDER = Ara: PED, IDLE, 1189
+SELECT_ANIMATION = Bir animasyon seçin
+IN_PLACE = Yerinde
+ANIMATION_EXISTS = Bu indekse sahip bir animasyon zaten var
+ANIM_NOT_IN_GAME_FILES = %1:%2 animasyonu oyun dosyalarında bulunamadı (anim/anim.img gerekli)
+
+# VIEWPORT
+VIEW = Görünüm
+VIEW_FRONT = Ön
+VIEW_BACK = Arka
+VIEW_LEFT = Sol
+VIEW_RIGHT = Sağ
+VIEW_TOP = Üst
+VIEW_BOTTOM = Alt
+FLOOR = Zemin
+CAMERA = Kamera
+FLY_SPEED = Uçuş hızı
+MOUSE_SENSITIVITY = Fare hassasiyeti
+UNIT_MPS = %1 m/s
+VIEWPORT_HINT = Sol tık: seç, döndür | Sağ tık + WASD/QE: uçuş (Shift: daha hızlı) | Orta tık: kaydır | tekerlek: yakınlaştır
+
+# BONES
+BONES = Kemikler
+BONE_1 = Gövde
+BONE_2 = Baş
+BONE_3 = Sol omuz
+BONE_4 = Sağ omuz
+BONE_5 = Sol el
+BONE_6 = Sağ el
+BONE_7 = Sol uyluk
+BONE_8 = Sağ uyluk
+BONE_9 = Sol ayak
+BONE_10 = Sağ ayak
+BONE_11 = Sağ baldır
+BONE_12 = Sol baldır
+BONE_13 = Sol ön kol
+BONE_14 = Sağ ön kol
+BONE_15 = Sol köprücük kemiği
+BONE_16 = Sağ köprücük kemiği
+BONE_17 = Boyun
+BONE_18 = Çene

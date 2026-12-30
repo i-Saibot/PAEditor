@@ -1,0 +1,233 @@
+# PAEditor - Lietuvių
+
+LANGUAGE_NAME = Lietuvių
+
+# COMMON
+OK = Gerai
+YES = Taip
+NO = Ne
+APPLY = Taikyti
+CANCEL = Atšaukti
+CLOSE = Užverti
+SAVE = Įrašyti
+CREATE = Sukurti
+LOAD = Įkelti
+SET = Nustatyti
+CHANGE = Keisti
+DELETE = Šalinti
+RESET = Atstatyti
+SEARCH_PLACEHOLDER = Paieška
+NOT_SELECTED = Nepasirinkta
+ABSENT = Nėra
+GRID_EMPTY = Įrašų nėra
+
+# STARTUP
+LOAD_UI = Inicijuojama sąsaja
+LOAD_DONE = Atlikta
+CRASH_TITLE = Klaidos ataskaita
+CRASH_REPORT = Ankstesnio paleidimo metu PAEditor užstrigo. Klaidos ataskaita įrašyta į:\n%1
+GAME_FILES_NOT_FOUND = Žaidimo failai nerasti kataloge %1\n\ndata/gtasa: gtasa.img, gtasa.ide, player.img\nmodels: savi IMG, DFF, TXD, IFP, IDE\n\n%2
+
+# LANGUAGE
+LANGUAGE = Kalba
+CHOOSE_LANGUAGE = Pasirinkite kalbą
+LANGUAGE_RESTART = Kalba bus pritaikyta paleidus iš naujo.\nPaleisti iš naujo dabar?
+
+# UPDATE
+CHECK_UPDATES = Tikrinti naujinimus
+UPDATE_TITLE = Naujinimas
+UPDATE = Atnaujinti
+LATER = Vėliau
+UPDATE_AVAILABLE = Yra versija %1
+UPDATE_LATEST = Įdiegta naujausia versija: %1
+UPDATE_RELEASE_PAGE = Laidos puslapis
+UPDATE_MANUAL_ONLY = Laidoje nėra naujinimo failo. Laidos puslapis bus atvertas naršyklėje
+UPDATE_CHECK_FAILED = Nepavyko patikrinti naujinimų: %1
+UPDATE_FAILED = Naujinimo klaida: %1
+UPDATE_RENAME_FAILED = Nepavyko pakeisti vykdomojo failo. Patikrinkite rašymo teises programos aplanke
+UPDATE_UNPACK_FAILED = Nepavyko išskleisti naujinimo archyvo.
+
+# MENU
+PROJECT = Projektas
+CREATE_MENU = Sukurti
+LOAD_MENU = Įkelti
+CLOSE_PROJECT = Užverti projektą
+EXPORT = Eksportuoti
+EXPORT_TOOLTIP = Eksportuoti į projects/export/<projektas>.txt
+EXPORT_SKIN = Skin
+UNDO_TOOLTIP = Anuliuoti (Ctrl+Z)
+REDO_TOOLTIP = Grąžinti (Ctrl+Y)
+
+# PROJECTS
+PROJECTS_TITLE = PAEditor projektai
+CREATE_PROJECT = Sukurti projektą
+LOAD_PROJECT = Įkelti projektą
+DATA_FOLDER = PAEditor duomenų aplankas
+DATA_FOLDER_HINT = Aplankas, kuriame yra projects
+PROJECT_NAME = Projekto pavadinimas
+PROJECT_NAME_PLACEHOLDER = Pavadinimas
+PROJECT_DETAILS = Objektų: %1  ·  skin %2  ·  %3
+PROJECT_LIST_EMPTY = Projektų sąrašas tuščias
+REMOVE_FROM_LIST = Pašalinti iš sąrašo
+ASK_REMOVE_PROJECT_FROM_LIST = Pašalinti „%1“ iš sąrašo? Projekto failas išliks.
+PROJECT_CLOSED = Dabartinis projektas užvertas
+NO_ACTIVE_PROJECT = Nėra aktyvaus projekto
+NO_PROJECT_MESSAGE = Sukurkite arba įkelkite projektą per meniu „Projektas“
+
+# PROJECT ERRORS
+ENTER_PROJECT_NAME = Įveskite projekto pavadinimą
+PROJECT_NAME_TOO_LONG = Didžiausias pavadinimo ilgis: %1 simboliai
+PROJECT_NAME_CHARS = Leidžiamos tik lotyniškos raidės, skaitmenys ir _
+PROJECT_EXISTS = Projektas tokiu pavadinimu jau yra
+PROJECT_FILE_NOT_FOUND = Projekto failas nerastas
+PROJECT_FILE_WITH_NAME_NOT_FOUND = Projekto failas tokiu pavadinimu nerastas
+PROJECT_FILE_BROKEN = Projekto failas nerastas arba sugadintas: %1
+CANNOT_OPEN = Nepavyko atverti %1
+WRITE_FAILED = Nepavyko įrašyti %1
+EXPORTED = Duomenys eksportuoti: %1
+
+# ATTACH LIST
+ATTACH_LIST = Priedų sąrašas
+ATTACH_LIST_INFO = Ctrl/Shift - pasirinkti kelis priedus\nDešinysis mygtukas - meniu, Del - šalinti
+ADD_ATTACH = Pridėti
+ATTACH_LIST_DELETE_ALL = Šalinti visus
+DUPLICATE_MENU = Dubliuoti
+SYMMETRY_MENU = Simetrija
+ADD_COMMENT_MENU = Pridėti komentarą
+EDIT_COMMENT_MENU = Keisti komentarą
+
+# ATTACH PROPERTIES
+PROPERTIES_ATTACH_N = Priedo %1 savybės
+PROPERTIES_ATTACH_NOT_SELECTED = Savybės - priedas nepasirinktas
+OBJECT = Objektas
+BONE = Kaulas
+OFFSET = Poslinkis
+ROTATION = Pasukimas
+SCALE = Mastelis
+COLOR_N = Spalva %1
+DEFAULT_COLOR = Numatytoji spalva
+COMMENT = Komentaras
+DRAG_TOOLTIP = Laikykite, kad keistumėte. Shift/Ctrl + pelės ratukas - keisti reikšmę.
+
+# EDITING
+EDIT = Redaguoti
+EDIT_TOOLTIP = W / E / R - iškart reikiamas režimas
+MOVE = Perkelti
+MODE_TOOLTIP = %1 (%2 arba %3)
+CHANGES_APPLIED = Pakeitimai pritaikyti
+EDIT_CANCELED = Redagavimas atšauktas
+
+# ATTACH MESSAGES
+ADD_COMMENT = Pridėti komentarą
+EDIT_COMMENT = Keisti komentarą
+COMMENT_PROMPT = Priedo #%1 komentaras (iki %2 simbolių)
+NO_ATTACH = Nėra sukurto priedo
+NO_FREE_SLOTS = Nėra laisvų vietų priedui
+SELECT_OBJECT_FIRST = Pirmiausia pasirinkite objektą
+SELECT_OBJECT_FIRST_PROPS = Norėdami nustatyti objektą, pasirinkite jį priedo savybėse
+DUPLICATED = Objektas dubliuotas
+NO_SLOT_FOR_DUPLICATE = Nėra laisvos vietos dublikatui
+NO_SLOT_FOR_SYMMETRY = Atlaisvinkite vieną vietą objekto simetrijai
+MOVED_TO_BONE = Priedas perkeltas ant kaulo %1
+ASK_DELETE_ONE = Šalinti šį priedą?
+ASK_DELETE_SELECTED = Šalinti visus pasirinktus priedus (%1)?
+ASK_DELETE_ALL = Šalinti visus priedus?
+DELETED = Objektas pašalintas
+ALL_DELETED = Visi priedai pašalinti
+
+# SYMMETRY
+SYMMETRY = Simetrija
+SYMMETRY_HINT = Veidrodinė kopija dedama ant priešingo kaulo į laisvą vietą
+INVERT = Invertuoti
+ROTATION_ONLY = Tik pasukimas
+OFFSET_AND_ROTATION = Poslinkis ir pasukimas
+
+# MANUAL INPUT
+MANUAL_INPUT_TITLE = Rankinis įvedimas, atskiriant kableliais
+MANUAL_INPUT_HINT = Objektas, Kaulas, fOffsetX, fOffsetY, fOffsetZ, fRotX, fRotY, fRotZ, fScaleX, fScaleY, fScaleZ, Color1, Color2
+ERR_NEED_OBJECT_BONE = Būtina bent: Objektas, Kaulas
+ERR_INVALID_VALUE = Neteisinga reikšmė: %1
+ERR_INVALID_BONE = Neteisingas kaulo ID
+
+# OBJECTS
+OBJECTS = Objektai
+OBJECT_MODEL = Objekto modelis
+OBJECT_BONE_INFO = Objektas %1, kaulas: %2
+TAB_SPECIFY = Nurodyti modelį
+TAB_SAVED = Mėgstami
+TAB_STANDARD = Standartiniai
+TAB_MODELS = Models
+MY_LIST = Mano sąrašas
+ADD_TO_LIST = Į sąrašą
+LIST_NAME_PLACEHOLDER = Pavadinimas sąraše
+SEARCH_ID_OR_MODEL = Paieška: modelio ID arba pavadinimas
+SEARCH_MODEL_IDS = Modelių ID paieška - IDEbase
+INVALID_OBJECT_MODEL = Objekto modelis neleidžiamas
+INVALID_OBJECT_MODEL_SET = Nurodytas neteisingas objekto modelis
+OBJECT_MODEL_EXISTS = Objekto modelis su šiuo ID jau yra
+MODEL_NOT_IN_IDE = Modelis %1 nerastas IDE
+
+# SKINS
+SKIN = Skin
+SKINS = Skinai
+SKIN_LIST = Skin sąrašas
+SKIN_TOOLTIP = Dešinysis mygtukas - keisti skin ir eksportuoti
+
+# COLORS
+COLORS = Spalvos
+COLOR_LIST = Spalvų sąrašas
+PALETTE = Paletė
+PALETTE_MENU = Paletė
+HEX_CODE = HEX kodas (RRGGBB)
+PICK_FROM_SCREEN = Paimti iš ekrano
+SAVE_COLOR_TO_LIST = Įrašyti į sąrašą
+COLOR_IN_LIST = Jau yra sąraše
+REMOVE_COLOR = Pašalinti spalvą nuo objekto
+INVALID_HEX = Neteisingas spalvos HEX kodas
+COLOR_EXISTS = Spalva su šiuo HEX kodu jau yra
+
+# ANIMATIONS
+ANIMATION = Animacija
+ANIMATIONS = Animacijos
+ALL_SAMP_ANIMATIONS = Visos SA-MP animacijos
+ANIM_SEARCH_PLACEHOLDER = Paieška: PED, IDLE, 1189
+SELECT_ANIMATION = Pasirinkite animaciją
+IN_PLACE = Vietoje
+ANIMATION_EXISTS = Animacija su šiuo indeksu jau yra
+ANIM_NOT_IN_GAME_FILES = Animacija %1:%2 nerasta žaidimo failuose (reikia anim/anim.img)
+
+# VIEWPORT
+VIEW = Rodinys
+VIEW_FRONT = Iš priekio
+VIEW_BACK = Iš galo
+VIEW_LEFT = Iš kairės
+VIEW_RIGHT = Iš dešinės
+VIEW_TOP = Iš viršaus
+VIEW_BOTTOM = Iš apačios
+FLOOR = Grindys
+CAMERA = Kamera
+FLY_SPEED = Skrydžio greitis
+MOUSE_SENSITIVITY = Pelės jautrumas
+UNIT_MPS = %1 m/s
+VIEWPORT_HINT = Kairysis: pasirinkti, sukti | Dešinysis + WASD/QE: skrydis (Shift: greičiau) | Vidurinis: slinkti | ratukas: mastelis
+
+# BONES
+BONES = Kaulai
+BONE_1 = Liemuo
+BONE_2 = Galva
+BONE_3 = Kairysis petys
+BONE_4 = Dešinysis petys
+BONE_5 = Kairė plaštaka
+BONE_6 = Dešinė plaštaka
+BONE_7 = Kairė šlaunis
+BONE_8 = Dešinė šlaunis
+BONE_9 = Kairė pėda
+BONE_10 = Dešinė pėda
+BONE_11 = Dešinė blauzda
+BONE_12 = Kairė blauzda
+BONE_13 = Kairysis dilbis
+BONE_14 = Dešinysis dilbis
+BONE_15 = Kairysis raktikaulis
+BONE_16 = Dešinysis raktikaulis
+BONE_17 = Kaklas
+BONE_18 = Žandikaulis

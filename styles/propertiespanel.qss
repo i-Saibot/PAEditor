@@ -1,0 +1,47 @@
+QWidget#PropertiesPanel
+{
+	background: #262626;
+	border: 1px solid #333333;
+	border-radius: 8px;
+}
+
+QFrame#PPanelSeparator
+{
+	color: #333333;
+	background: #333333;
+	max-height: 1px;
+	border: none;
+}
+
+QSpinBox#PPanelFieldWithButton
+{
+	border-top-right-radius: 0;
+	border-bottom-right-radius: 0;
+}
+
+QPushButton#PPanelFieldButton
+{
+	background: #1e1e1e;
+	border: 1px solid #3d3d3d;
+	border-left: none;
+	border-radius: 0;
+	border-top-right-radius: 5px;
+	border-bottom-right-radius: 5px;
+	padding: 0;
+}
+
+QPushButton#PPanelFieldButton:hover
+{
+	background: #2c2c2c;
+}
+
+QPushButton#PPanelFieldButton:pressed
+{
+	background: #252525;
+}
+
+QToolButton#PPanelColorButton
+{
+	border-top-right-radius: 0;
+	border-bottom-right-radius: 0;
+}

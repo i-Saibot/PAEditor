@@ -1,0 +1,233 @@
+# PAEditor - Español
+
+LANGUAGE_NAME = Español
+
+# COMMON
+OK = Aceptar
+YES = Sí
+NO = No
+APPLY = Aplicar
+CANCEL = Cancelar
+CLOSE = Cerrar
+SAVE = Guardar
+CREATE = Crear
+LOAD = Cargar
+SET = Establecer
+CHANGE = Cambiar
+DELETE = Eliminar
+RESET = Restablecer
+SEARCH_PLACEHOLDER = Buscar
+NOT_SELECTED = No seleccionado
+ABSENT = Ninguno
+GRID_EMPTY = Sin registros
+
+# STARTUP
+LOAD_UI = Inicializando la interfaz
+LOAD_DONE = Listo
+CRASH_TITLE = Informe de error
+CRASH_REPORT = PAEditor falló en la ejecución anterior. El informe de error se guardó en:\n%1
+GAME_FILES_NOT_FOUND = No se encontraron los archivos del juego en %1\n\ndata/gtasa: gtasa.img, gtasa.ide, player.img\nmodels: IMG, DFF, TXD, IFP, IDE propios\n\n%2
+
+# LANGUAGE
+LANGUAGE = Idioma
+CHOOSE_LANGUAGE = Seleccione el idioma
+LANGUAGE_RESTART = El idioma se aplicará tras reiniciar.\n¿Reiniciar ahora?
+
+# UPDATE
+CHECK_UPDATES = Buscar actualizaciones
+UPDATE_TITLE = Actualización
+UPDATE = Actualizar
+LATER = Más tarde
+UPDATE_AVAILABLE = Versión %1 disponible
+UPDATE_LATEST = Última versión instalada: %1
+UPDATE_RELEASE_PAGE = Página de la versión
+UPDATE_MANUAL_ONLY = La versión no tiene archivo de actualización. Su página se abrirá en el navegador
+UPDATE_CHECK_FAILED = Error al buscar actualizaciones: %1
+UPDATE_FAILED = Error de actualización: %1
+UPDATE_RENAME_FAILED = No se pudo reemplazar el ejecutable. Compruebe los permisos de escritura en la carpeta de la aplicación
+UPDATE_UNPACK_FAILED = No se pudo descomprimir el archivo de actualización.
+
+# MENU
+PROJECT = Proyecto
+CREATE_MENU = Crear
+LOAD_MENU = Cargar
+CLOSE_PROJECT = Cerrar proyecto
+EXPORT = Exportar
+EXPORT_TOOLTIP = Exportar a projects/export/<proyecto>.txt
+EXPORT_SKIN = Skin
+UNDO_TOOLTIP = Deshacer (Ctrl+Z)
+REDO_TOOLTIP = Rehacer (Ctrl+Y)
+
+# PROJECTS
+PROJECTS_TITLE = Proyectos de PAEditor
+CREATE_PROJECT = Crear proyecto
+LOAD_PROJECT = Cargar proyecto
+DATA_FOLDER = Carpeta de datos de PAEditor
+DATA_FOLDER_HINT = Carpeta que contiene projects
+PROJECT_NAME = Nombre del proyecto
+PROJECT_NAME_PLACEHOLDER = Nombre
+PROJECT_DETAILS = Objetos: %1  ·  skin %2  ·  %3
+PROJECT_LIST_EMPTY = La lista de proyectos está vacía
+REMOVE_FROM_LIST = Quitar de la lista
+ASK_REMOVE_PROJECT_FROM_LIST = ¿Quitar «%1» de la lista? El archivo del proyecto se conservará.
+PROJECT_CLOSED = Proyecto actual cerrado
+NO_ACTIVE_PROJECT = No hay ningún proyecto activo
+NO_PROJECT_MESSAGE = Cree o cargue un proyecto desde el menú «Proyecto»
+
+# PROJECT ERRORS
+ENTER_PROJECT_NAME = Introduzca el nombre del proyecto
+PROJECT_NAME_TOO_LONG = Longitud máxima del nombre: %1 caracteres
+PROJECT_NAME_CHARS = Solo se permiten letras latinas, dígitos y _
+PROJECT_EXISTS = Ya existe un proyecto con este nombre
+PROJECT_FILE_NOT_FOUND = Archivo del proyecto no encontrado
+PROJECT_FILE_WITH_NAME_NOT_FOUND = No se encontró un archivo de proyecto con este nombre
+PROJECT_FILE_BROKEN = Archivo del proyecto no encontrado o dañado: %1
+CANNOT_OPEN = No se pudo abrir %1
+WRITE_FAILED = No se pudo escribir %1
+EXPORTED = Datos exportados: %1
+
+# ATTACH LIST
+ATTACH_LIST = Lista de accesorios
+ATTACH_LIST_INFO = Ctrl/Shift - seleccionar varios accesorios\nClic derecho - menú, Supr - eliminar
+ADD_ATTACH = Añadir
+ATTACH_LIST_DELETE_ALL = Eliminar todos
+DUPLICATE_MENU = Duplicar
+SYMMETRY_MENU = Simetría
+ADD_COMMENT_MENU = Añadir comentario
+EDIT_COMMENT_MENU = Editar comentario
+
+# ATTACH PROPERTIES
+PROPERTIES_ATTACH_N = Propiedades del accesorio %1
+PROPERTIES_ATTACH_NOT_SELECTED = Propiedades - ningún accesorio seleccionado
+OBJECT = Objeto
+BONE = Hueso
+OFFSET = Desplazamiento
+ROTATION = Rotación
+SCALE = Escala
+COLOR_N = Color %1
+DEFAULT_COLOR = Color predeterminado
+COMMENT = Comentario
+DRAG_TOOLTIP = Mantenga pulsado para cambiar. Shift/Ctrl + rueda del ratón - cambiar el valor.
+
+# EDITING
+EDIT = Editar
+EDIT_TOOLTIP = W / E / R - cambiar directamente de modo
+MOVE = Mover
+MODE_TOOLTIP = %1 (%2 o %3)
+CHANGES_APPLIED = Cambios aplicados
+EDIT_CANCELED = Edición cancelada
+
+# ATTACH MESSAGES
+ADD_COMMENT = Añadir comentario
+EDIT_COMMENT = Editar comentario
+COMMENT_PROMPT = Comentario del accesorio #%1 (hasta %2 caracteres)
+NO_ATTACH = No hay ningún accesorio creado
+NO_FREE_SLOTS = No hay ranuras libres para accesorios
+SELECT_OBJECT_FIRST = Primero seleccione un objeto
+SELECT_OBJECT_FIRST_PROPS = Para establecer el objeto, selecciónelo en las propiedades del accesorio
+DUPLICATED = Objeto duplicado
+NO_SLOT_FOR_DUPLICATE = No hay ranura libre para el duplicado
+NO_SLOT_FOR_SYMMETRY = Libere una ranura para reflejar el objeto
+MOVED_TO_BONE = Accesorio movido al hueso %1
+ASK_DELETE_ONE = ¿Eliminar este accesorio?
+ASK_DELETE_SELECTED = ¿Eliminar todos los accesorios seleccionados (%1)?
+ASK_DELETE_ALL = ¿Eliminar todos los accesorios?
+DELETED = Objeto eliminado
+ALL_DELETED = Todos los accesorios eliminados
+
+# SYMMETRY
+SYMMETRY = Simetría
+SYMMETRY_HINT = La copia reflejada se coloca en el hueso opuesto en una ranura libre
+INVERT = Invertir
+ROTATION_ONLY = Solo rotación
+OFFSET_AND_ROTATION = Desplazamiento y rotación
+
+# MANUAL INPUT
+MANUAL_INPUT_TITLE = Entrada manual, separada por comas
+MANUAL_INPUT_HINT = Objeto, Hueso, fOffsetX, fOffsetY, fOffsetZ, fRotX, fRotY, fRotZ, fScaleX, fScaleY, fScaleZ, Color1, Color2
+ERR_NEED_OBJECT_BONE = Mínimo necesario: Objeto, Hueso
+ERR_INVALID_VALUE = Valor no válido: %1
+ERR_INVALID_BONE = ID de hueso no válido
+
+# OBJECTS
+OBJECTS = Objetos
+OBJECT_MODEL = Modelo del objeto
+OBJECT_BONE_INFO = Objeto %1, hueso: %2
+TAB_SPECIFY = Indicar modelo
+TAB_SAVED = Favoritos
+TAB_STANDARD = Estándar
+TAB_MODELS = Models
+MY_LIST = Mi lista
+ADD_TO_LIST = Añadir a la lista
+LIST_NAME_PLACEHOLDER = Nombre en la lista
+SEARCH_ID_OR_MODEL = Buscar: ID o nombre del modelo
+SEARCH_MODEL_IDS = Búsqueda de ID de modelos - IDEbase
+INVALID_OBJECT_MODEL = Modelo de objeto no válido
+INVALID_OBJECT_MODEL_SET = Se indicó un modelo de objeto no válido
+OBJECT_MODEL_EXISTS = Ya existe un modelo de objeto con este ID
+MODEL_NOT_IN_IDE = Modelo %1 no encontrado en IDE
+
+# SKINS
+SKIN = Skin
+SKINS = Skins
+SKIN_LIST = Lista de skins
+SKIN_TOOLTIP = Clic derecho - cambiar skin y exportar
+
+# COLORS
+COLORS = Colores
+COLOR_LIST = Lista de colores
+PALETTE = Paleta
+PALETTE_MENU = Paleta
+HEX_CODE = Código HEX (RRGGBB)
+PICK_FROM_SCREEN = Capturar de la pantalla
+SAVE_COLOR_TO_LIST = Guardar en la lista
+COLOR_IN_LIST = Ya está en la lista
+REMOVE_COLOR = Quitar el color del objeto
+INVALID_HEX = Código HEX de color no válido
+COLOR_EXISTS = Ya existe un color con este código HEX
+
+# ANIMATIONS
+ANIMATION = Animación
+ANIMATIONS = Animaciones
+ALL_SAMP_ANIMATIONS = Todas las animaciones de SA-MP
+ANIM_SEARCH_PLACEHOLDER = Buscar: PED, IDLE, 1189
+SELECT_ANIMATION = Seleccione una animación
+IN_PLACE = En el sitio
+ANIMATION_EXISTS = Ya existe una animación con este índice
+ANIM_NOT_IN_GAME_FILES = Animación %1:%2 no encontrada en los archivos del juego (se requiere anim/anim.img)
+
+# VIEWPORT
+VIEW = Vista
+VIEW_FRONT = Frente
+VIEW_BACK = Atrás
+VIEW_LEFT = Izquierda
+VIEW_RIGHT = Derecha
+VIEW_TOP = Arriba
+VIEW_BOTTOM = Abajo
+FLOOR = Suelo
+CAMERA = Cámara
+FLY_SPEED = Velocidad de vuelo
+MOUSE_SENSITIVITY = Sensibilidad del ratón
+UNIT_MPS = %1 m/s
+VIEWPORT_HINT = Clic izq.: seleccionar, rotar | Clic der. + WASD/QE: volar (Shift: más rápido) | Botón central: desplazar | rueda: zoom
+
+# BONES
+BONES = Huesos
+BONE_1 = Torso
+BONE_2 = Cabeza
+BONE_3 = Hombro izquierdo
+BONE_4 = Hombro derecho
+BONE_5 = Mano izquierda
+BONE_6 = Mano derecha
+BONE_7 = Muslo izquierdo
+BONE_8 = Muslo derecho
+BONE_9 = Pie izquierdo
+BONE_10 = Pie derecho
+BONE_11 = Pantorrilla derecha
+BONE_12 = Pantorrilla izquierda
+BONE_13 = Antebrazo izquierdo
+BONE_14 = Antebrazo derecho
+BONE_15 = Clavícula izquierda
+BONE_16 = Clavícula derecha
+BONE_17 = Cuello
+BONE_18 = Mandíbula

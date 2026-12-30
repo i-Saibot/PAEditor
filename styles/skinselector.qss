@@ -1,0 +1,109 @@
+QWidget#SkinSelector
+{
+	background: rgba(30, 30, 30, 230);
+	border: 1px solid #424242;
+	border-radius: 8px;
+}
+
+QToolButton#SkinSelectorNav
+{
+	background: #2e2e2e;
+	border: 1px solid #424242;
+	border-radius: 14px;
+	padding: 0;
+}
+
+QToolButton#SkinSelectorNav:hover
+{
+	background: #3c3c3c;
+	border-color: #555555;
+}
+
+QToolButton#SkinSelectorNav:pressed
+{
+	background: #262626;
+}
+
+QLabel#SkinSelectorCaption
+{
+	color: #9a9a9a;
+	font-size: 9pt;
+	font-weight: 600;
+}
+
+QSpinBox#SkinSelectorSpin
+{
+	background: transparent;
+	border: none;
+	border-bottom: 1px solid transparent;
+	border-radius: 0;
+	padding: 0 2px;
+	color: #ececec;
+	font-size: 11pt;
+	font-weight: 600;
+}
+
+QSpinBox#SkinSelectorSpin:hover
+{
+	border-bottom-color: #4a4a4a;
+}
+
+QSpinBox#SkinSelectorSpin:focus
+{
+	border-bottom-color: #38a584;
+}
+
+QPushButton#SkinSelectorList
+{
+	background: transparent;
+	border: none;
+	border-left: 1px solid #383838;
+	border-radius: 0;
+	border-top-right-radius: 7px;
+	border-bottom-right-radius: 7px;
+	padding: 0 12px;
+	color: #a8a8a8;
+	font-size: 9pt;
+}
+
+QPushButton#SkinSelectorList:hover
+{
+	background: rgba(255, 255, 255, 12);
+	color: #ececec;
+}
+
+QWidget#SideBar
+{
+	background: rgba(30, 30, 30, 230);
+	border: 1px solid #424242;
+	border-radius: 8px;
+}
+
+QToolButton#SideBarButton
+{
+	background: transparent;
+	border: 1px solid transparent;
+	border-radius: 6px;
+	padding: 0;
+}
+
+QToolButton#SideBarButton:hover
+{
+	background: #3a3a3a;
+}
+
+QToolButton#SideBarButton:checked
+{
+	background: #3f3f3f;
+	border-color: #555555;
+}
+
+QToolButton#SideBarButton:checked:hover
+{
+	background: #474747;
+}
+
+QToolButton#SideBarButton::menu-indicator
+{
+	image: none;
+}

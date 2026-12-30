@@ -1,0 +1,29 @@
+QWidget#SideBar
+{
+	background: rgba(30, 30, 30, 230);
+	border: 1px solid #424242;
+	border-radius: 10px;
+}
+
+QToolButton#SideBarButton
+{
+	background: transparent;
+	border: 1px solid transparent;
+	border-radius: 7px;
+}
+
+QToolButton#SideBarButton:hover
+{
+	background: #3a3a3a;
+}
+
+QToolButton#SideBarButton:checked
+{
+	background: #3f3f3f;
+	border-color: #555555;
+}
+
+QToolButton#SideBarButton:checked:hover
+{
+	background: #474747;
+}

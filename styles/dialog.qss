@@ -1,0 +1,47 @@
+QDialog#Dialog
+{
+	background: #1e1e1e;
+}
+
+QLabel#DialogText
+{
+	color: #d6d6d6;
+}
+
+QLabel#DialogError
+{
+	color: #e06c6c;
+}
+
+QPushButton#Danger:hover 
+{
+	background: #6b2c2c;
+	border-color: #8a3a3a;
+}
+
+QListWidget#DialogList
+{
+	background: #252526;
+	color: #d6d6d6;
+	border: 1px solid #3c3c3c;
+	border-radius: 4px;
+	padding: 4px;
+	outline: none;
+}
+
+QListWidget#DialogList::item
+{
+	padding: 6px 8px;
+	border-radius: 3px;
+}
+
+QListWidget#DialogList::item:hover
+{
+	background: #2a2d2e;
+}
+
+QListWidget#DialogList::item:selected
+{
+	background: #094771;
+	color: #ffffff;
+}

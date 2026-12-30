@@ -1,0 +1,53 @@
+QWidget#AttachList
+{
+	background: #262626;
+	border: 1px solid #333333;
+	border-radius: 8px;
+}
+
+QTreeWidget#AttachListTree::item
+{
+	border-right: 1px solid #333333;
+	border-bottom: 1px solid #2c2c2c;
+	padding: 7px 6px;
+}
+
+QTreeWidget#AttachListTree QHeaderView::section
+{
+	border-right: 1px solid #333333;
+	border-bottom: 1px solid #3a3a3a;
+	padding: 6px 2px;
+	font-size: 8pt;
+}
+
+QTreeWidget#AttachListTree QHeaderView::section:last
+{
+	border-right: none;
+}
+
+QPushButton#AttachListDeleteAll:hover
+{
+	background: #6b2c2c;
+	border-color: #8a3a3a;
+}
+
+QPushButton#AttachListAddAttach
+{
+	background: #4a4a4a;
+	border: 1px solid #5a5a5a;
+	border-radius: 6px;
+	padding: 4px 8px;
+	color: #f2f2f2;
+	font-weight: 600;
+}
+
+QPushButton#AttachListAddAttach:hover
+{
+	background: #555555;
+	border-color: #666666;
+}
+
+QPushButton#AttachListAddAttach:pressed
+{
+	background: #404040;
+}

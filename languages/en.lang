@@ -1,0 +1,233 @@
+# PAEditor - English
+
+LANGUAGE_NAME = English
+
+# COMMON
+OK = OK
+YES = Yes
+NO = No
+APPLY = Apply
+CANCEL = Cancel
+CLOSE = Close
+SAVE = Save
+CREATE = Create
+LOAD = Load
+SET = Set
+CHANGE = Change
+DELETE = Delete
+RESET = Reset
+SEARCH_PLACEHOLDER = Search
+NOT_SELECTED = Not selected
+ABSENT = None
+GRID_EMPTY = No entries
+
+# STARTUP
+LOAD_UI = Initializing interface
+LOAD_DONE = Done
+CRASH_TITLE = Error report
+CRASH_REPORT = PAEditor crashed during the previous run. The error report was written to:\n%1
+GAME_FILES_NOT_FOUND = Game files not found in %1\n\ndata/gtasa: gtasa.img, gtasa.ide, player.img\nmodels: custom IMG, DFF, TXD, IFP, IDE\n\n%2
+
+# LANGUAGE
+LANGUAGE = Language
+CHOOSE_LANGUAGE = Select language
+LANGUAGE_RESTART = The language will be applied after restart.\nRestart now?
+
+# UPDATE
+CHECK_UPDATES = Check for updates
+UPDATE_TITLE = Update
+UPDATE = Update
+LATER = Later
+UPDATE_AVAILABLE = Version %1 is available
+UPDATE_LATEST = Latest version installed: %1
+UPDATE_RELEASE_PAGE = Release page
+UPDATE_MANUAL_ONLY = The release has no update file. The release page will open in the browser
+UPDATE_CHECK_FAILED = Update check failed: %1
+UPDATE_FAILED = Update failed: %1
+UPDATE_RENAME_FAILED = Failed to replace the executable. Check write permissions for the application folder
+UPDATE_UNPACK_FAILED = Failed to unpack the update archive.
+
+# MENU
+PROJECT = Project
+CREATE_MENU = Create
+LOAD_MENU = Load
+CLOSE_PROJECT = Close project
+EXPORT = Export
+EXPORT_TOOLTIP = Export to projects/export/<project>.txt
+EXPORT_SKIN = Skin
+UNDO_TOOLTIP = Undo (Ctrl+Z)
+REDO_TOOLTIP = Redo (Ctrl+Y)
+
+# PROJECTS
+PROJECTS_TITLE = PAEditor projects
+CREATE_PROJECT = Create project
+LOAD_PROJECT = Load project
+DATA_FOLDER = PAEditor data folder
+DATA_FOLDER_HINT = Folder containing projects
+PROJECT_NAME = Project name
+PROJECT_NAME_PLACEHOLDER = Name
+PROJECT_DETAILS = Objects: %1  ·  skin %2  ·  %3
+PROJECT_LIST_EMPTY = Project list is empty
+REMOVE_FROM_LIST = Remove from list
+ASK_REMOVE_PROJECT_FROM_LIST = Remove “%1” from the list? The project file will be kept.
+PROJECT_CLOSED = Current project closed
+NO_ACTIVE_PROJECT = No active project
+NO_PROJECT_MESSAGE = Create or load a project from the “Project” menu
+
+# PROJECT ERRORS
+ENTER_PROJECT_NAME = Enter a project name
+PROJECT_NAME_TOO_LONG = Maximum name length: %1 characters
+PROJECT_NAME_CHARS = Only Latin letters, digits and _ are allowed
+PROJECT_EXISTS = A project with this name already exists
+PROJECT_FILE_NOT_FOUND = Project file not found
+PROJECT_FILE_WITH_NAME_NOT_FOUND = No project file with this name found
+PROJECT_FILE_BROKEN = Project file not found or corrupted: %1
+CANNOT_OPEN = Failed to open %1
+WRITE_FAILED = Failed to write %1
+EXPORTED = Data exported: %1
+
+# ATTACH LIST
+ATTACH_LIST = Attachment list
+ATTACH_LIST_INFO = Ctrl/Shift - select multiple attachments\nRMB - menu, Del - delete
+ADD_ATTACH = Add
+ATTACH_LIST_DELETE_ALL = Delete all
+DUPLICATE_MENU = Duplicate
+SYMMETRY_MENU = Symmetry
+ADD_COMMENT_MENU = Add comment
+EDIT_COMMENT_MENU = Edit comment
+
+# ATTACH PROPERTIES
+PROPERTIES_ATTACH_N = Attachment %1 properties
+PROPERTIES_ATTACH_NOT_SELECTED = Properties - no attachment selected
+OBJECT = Object
+BONE = Bone
+OFFSET = Offset
+ROTATION = Rotation
+SCALE = Scale
+COLOR_N = Color %1
+DEFAULT_COLOR = Default color
+COMMENT = Comment
+DRAG_TOOLTIP = Hold to change. Shift/Ctrl + mouse wheel - change value.
+
+# EDITING
+EDIT = Edit
+EDIT_TOOLTIP = W / E / R - switch mode directly
+MOVE = Move
+MODE_TOOLTIP = %1 (%2 or %3)
+CHANGES_APPLIED = Changes applied
+EDIT_CANCELED = Editing canceled
+
+# ATTACH MESSAGES
+ADD_COMMENT = Add comment
+EDIT_COMMENT = Edit comment
+COMMENT_PROMPT = Comment for attachment #%1 (up to %2 characters)
+NO_ATTACH = No attachment created
+NO_FREE_SLOTS = No free attachment slots
+SELECT_OBJECT_FIRST = Select an object first
+SELECT_OBJECT_FIRST_PROPS = To set an object, select it in the attachment properties
+DUPLICATED = Object duplicated
+NO_SLOT_FOR_DUPLICATE = No free slot for a duplicate
+NO_SLOT_FOR_SYMMETRY = Free one slot to mirror the object
+MOVED_TO_BONE = Attachment moved to bone %1
+ASK_DELETE_ONE = Delete this attachment?
+ASK_DELETE_SELECTED = Delete all selected attachments (%1)?
+ASK_DELETE_ALL = Delete all attachments?
+DELETED = Object deleted
+ALL_DELETED = All attachments deleted
+
+# SYMMETRY
+SYMMETRY = Symmetry
+SYMMETRY_HINT = The mirrored copy is placed on the opposite bone in a free slot
+INVERT = Invert
+ROTATION_ONLY = Rotation only
+OFFSET_AND_ROTATION = Offset and rotation
+
+# MANUAL INPUT
+MANUAL_INPUT_TITLE = Manual input, comma-separated
+MANUAL_INPUT_HINT = Object, Bone, fOffsetX, fOffsetY, fOffsetZ, fRotX, fRotY, fRotZ, fScaleX, fScaleY, fScaleZ, Color1, Color2
+ERR_NEED_OBJECT_BONE = Required at least: Object, Bone
+ERR_INVALID_VALUE = Invalid value: %1
+ERR_INVALID_BONE = Invalid bone ID
+
+# OBJECTS
+OBJECTS = Objects
+OBJECT_MODEL = Object model
+OBJECT_BONE_INFO = Object %1, bone: %2
+TAB_SPECIFY = Specify model
+TAB_SAVED = Favorites
+TAB_STANDARD = Standard
+TAB_MODELS = Models
+MY_LIST = My list
+ADD_TO_LIST = Add to list
+LIST_NAME_PLACEHOLDER = List name
+SEARCH_ID_OR_MODEL = Search: model ID or name
+SEARCH_MODEL_IDS = Model ID search - IDEbase
+INVALID_OBJECT_MODEL = Invalid object model
+INVALID_OBJECT_MODEL_SET = Invalid object model specified
+OBJECT_MODEL_EXISTS = An object model with this ID already exists
+MODEL_NOT_IN_IDE = Model %1 not found in IDE
+
+# SKINS
+SKIN = Skin
+SKINS = Skins
+SKIN_LIST = Skin list
+SKIN_TOOLTIP = RMB - change skin and export
+
+# COLORS
+COLORS = Colors
+COLOR_LIST = Color list
+PALETTE = Palette
+PALETTE_MENU = Palette
+HEX_CODE = HEX code (RRGGBB)
+PICK_FROM_SCREEN = Pick from screen
+SAVE_COLOR_TO_LIST = Save to list
+COLOR_IN_LIST = Already in list
+REMOVE_COLOR = Remove color from object
+INVALID_HEX = Invalid HEX color code
+COLOR_EXISTS = A color with this HEX code already exists
+
+# ANIMATIONS
+ANIMATION = Animation
+ANIMATIONS = Animations
+ALL_SAMP_ANIMATIONS = All SA-MP animations
+ANIM_SEARCH_PLACEHOLDER = Search: PED, IDLE, 1189
+SELECT_ANIMATION = Select an animation
+IN_PLACE = In place
+ANIMATION_EXISTS = An animation with this index already exists
+ANIM_NOT_IN_GAME_FILES = Animation %1:%2 not found in game files (anim/anim.img required)
+
+# VIEWPORT
+VIEW = View
+VIEW_FRONT = Front
+VIEW_BACK = Back
+VIEW_LEFT = Left
+VIEW_RIGHT = Right
+VIEW_TOP = Top
+VIEW_BOTTOM = Bottom
+FLOOR = Floor
+CAMERA = Camera
+FLY_SPEED = Flight speed
+MOUSE_SENSITIVITY = Mouse sensitivity
+UNIT_MPS = %1 m/s
+VIEWPORT_HINT = LMB: select, rotate | RMB + WASD/QE: fly (Shift: faster) | MMB: pan | wheel: zoom
+
+# BONES
+BONES = Bones
+BONE_1 = Torso
+BONE_2 = Head
+BONE_3 = Left shoulder
+BONE_4 = Right shoulder
+BONE_5 = Left hand
+BONE_6 = Right hand
+BONE_7 = Left thigh
+BONE_8 = Right thigh
+BONE_9 = Left foot
+BONE_10 = Right foot
+BONE_11 = Right calf
+BONE_12 = Left calf
+BONE_13 = Left forearm
+BONE_14 = Right forearm
+BONE_15 = Left clavicle
+BONE_16 = Right clavicle
+BONE_17 = Neck
+BONE_18 = Jaw

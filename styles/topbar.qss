@@ -1,0 +1,106 @@
+QWidget#TopBar
+{
+	background: #262626;
+	border-bottom: 1px solid #333333;
+}
+
+QFrame#TopBarSeparator
+{
+	background: #3a3a3a;
+	border: none;
+}
+
+QLabel#TopBarAppTitleAccent
+{
+	font-size: 12pt;
+	font-weight: 600;
+	color: #38a584;
+}
+
+QLabel#TopBarAppTitle
+{
+	font-size: 12pt;
+	font-weight: 600;
+	color: #ececec;
+}
+
+QWidget#TopBarToolGroup
+{
+	background: #2a2a2a;
+	border: 1px solid #383838;
+	border-radius: 8px;
+}
+
+QToolButton#TopBarGroupButton
+{
+	background: transparent;
+	border: none;
+	border-radius: 5px;
+	padding: 4px 10px;
+	color: #d6d6d6;
+}
+
+QToolButton#TopBarGroupButton:hover
+{
+	background: #3a3a3a;
+}
+
+QToolButton#TopBarGroupButton:checked
+{
+	background: transparent;
+	color: #ececec;
+}
+
+QToolButton#TopBarGroupButton:checked:hover
+{
+	background: #3a3a3a;
+}
+
+QToolButton#TopBarGroupButton:disabled
+{
+	color: #5a5a5a;
+}
+
+QToolButton#TopBarGroupButton[version="true"]
+{
+	color: #9a9a9a;
+	font-weight: 600;
+	padding-left: 12px;
+	padding-right: 12px;
+}
+
+QToolButton#TopBarGroupButton[version="true"]:hover
+{
+	color: #e6e6e6;
+}
+
+QToolButton#TopBarGroupButton[version="true"][updateAvailable="true"]
+{
+	color: #38a584;
+}
+
+QToolButton#TopBarGroupButton[version="true"][updateAvailable="true"]:hover
+{
+	color: #4cc29d;
+}
+
+QPushButton#TopBarGroupAccent
+{
+	background: #dcdcdc;
+	border: none;
+	border-radius: 5px;
+	padding: 4px 14px;
+	color: #1e1e1e;
+	font-weight: 600;
+}
+
+QPushButton#TopBarGroupAccent:hover
+{
+	background: #f0f0f0;
+}
+
+QPushButton#TopBarGroupAccent:disabled
+{
+	background: #3a3a3a;
+	color: #777777;
+}

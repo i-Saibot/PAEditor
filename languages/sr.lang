@@ -1,0 +1,233 @@
+# PAEditor - Srpski / Hrvatski / Bosanski
+
+LANGUAGE_NAME = Srpski / Hrvatski / Bosanski
+
+# COMMON
+OK = OK
+YES = Da
+NO = Ne
+APPLY = Primijeni
+CANCEL = Otkaži
+CLOSE = Zatvori
+SAVE = Sačuvaj
+CREATE = Kreiraj
+LOAD = Učitaj
+SET = Postavi
+CHANGE = Promijeni
+DELETE = Izbriši
+RESET = Resetuj
+SEARCH_PLACEHOLDER = Pretraga
+NOT_SELECTED = Nije odabrano
+ABSENT = Nema
+GRID_EMPTY = Nema zapisa
+
+# STARTUP
+LOAD_UI = Inicijalizacija interfejsa
+LOAD_DONE = Gotovo
+CRASH_TITLE = Izvještaj o grešci
+CRASH_REPORT = PAEditor se srušio pri prethodnom pokretanju. Izvještaj o grešci zapisan je u:\n%1
+GAME_FILES_NOT_FOUND = Datoteke igre nisu pronađene u %1\n\ndata/gtasa: gtasa.img, gtasa.ide, player.img\nmodels: vlastiti IMG, DFF, TXD, IFP, IDE\n\n%2
+
+# LANGUAGE
+LANGUAGE = Jezik
+CHOOSE_LANGUAGE = Odaberite jezik
+LANGUAGE_RESTART = Jezik će biti primijenjen nakon ponovnog pokretanja.\nPonovo pokrenuti sada?
+
+# UPDATE
+CHECK_UPDATES = Provjeri ažuriranja
+UPDATE_TITLE = Ažuriranje
+UPDATE = Ažuriraj
+LATER = Kasnije
+UPDATE_AVAILABLE = Dostupna je verzija %1
+UPDATE_LATEST = Instalirana je najnovija verzija: %1
+UPDATE_RELEASE_PAGE = Stranica izdanja
+UPDATE_MANUAL_ONLY = Izdanje nema datoteku ažuriranja. Stranica izdanja otvorit će se u pregledniku
+UPDATE_CHECK_FAILED = Provjera ažuriranja nije uspjela: %1
+UPDATE_FAILED = Greška ažuriranja: %1
+UPDATE_RENAME_FAILED = Zamjena izvršne datoteke nije uspjela. Provjerite prava pisanja u folder aplikacije
+UPDATE_UNPACK_FAILED = Raspakivanje arhive ažuriranja nije uspjelo.
+
+# MENU
+PROJECT = Projekat
+CREATE_MENU = Kreiraj
+LOAD_MENU = Učitaj
+CLOSE_PROJECT = Zatvori projekat
+EXPORT = Izvoz
+EXPORT_TOOLTIP = Izvoz u projects/export/<projekat>.txt
+EXPORT_SKIN = Skin
+UNDO_TOOLTIP = Poništi (Ctrl+Z)
+REDO_TOOLTIP = Ponovi (Ctrl+Y)
+
+# PROJECTS
+PROJECTS_TITLE = PAEditor projekti
+CREATE_PROJECT = Kreiraj projekat
+LOAD_PROJECT = Učitaj projekat
+DATA_FOLDER = PAEditor folder podataka
+DATA_FOLDER_HINT = Folder koji sadrži projects
+PROJECT_NAME = Naziv projekta
+PROJECT_NAME_PLACEHOLDER = Naziv
+PROJECT_DETAILS = Objekata: %1  ·  skin %2  ·  %3
+PROJECT_LIST_EMPTY = Lista projekata je prazna
+REMOVE_FROM_LIST = Ukloni s liste
+ASK_REMOVE_PROJECT_FROM_LIST = Ukloniti „%1” s liste? Datoteka projekta ostaje sačuvana.
+PROJECT_CLOSED = Trenutni projekat je zatvoren
+NO_ACTIVE_PROJECT = Nema aktivnog projekta
+NO_PROJECT_MESSAGE = Kreirajte ili učitajte projekat iz menija „Projekat”
+
+# PROJECT ERRORS
+ENTER_PROJECT_NAME = Unesite naziv projekta
+PROJECT_NAME_TOO_LONG = Najveća dužina naziva: %1 znaka
+PROJECT_NAME_CHARS = Dozvoljena su samo latinična slova, cifre i _
+PROJECT_EXISTS = Projekat s tim nazivom već postoji
+PROJECT_FILE_NOT_FOUND = Datoteka projekta nije pronađena
+PROJECT_FILE_WITH_NAME_NOT_FOUND = Datoteka projekta s tim nazivom nije pronađena
+PROJECT_FILE_BROKEN = Datoteka projekta nije pronađena ili je oštećena: %1
+CANNOT_OPEN = Otvaranje %1 nije uspjelo
+WRITE_FAILED = Zapisivanje %1 nije uspjelo
+EXPORTED = Podaci su izvezeni: %1
+
+# ATTACH LIST
+ATTACH_LIST = Lista dodataka
+ATTACH_LIST_INFO = Ctrl/Shift - odabir više dodataka\nDesni klik - meni, Del - izbriši
+ADD_ATTACH = Dodaj
+ATTACH_LIST_DELETE_ALL = Izbriši sve
+DUPLICATE_MENU = Dupliciraj
+SYMMETRY_MENU = Simetrija
+ADD_COMMENT_MENU = Dodaj komentar
+EDIT_COMMENT_MENU = Uredi komentar
+
+# ATTACH PROPERTIES
+PROPERTIES_ATTACH_N = Svojstva dodatka %1
+PROPERTIES_ATTACH_NOT_SELECTED = Svojstva - dodatak nije odabran
+OBJECT = Objekat
+BONE = Kost
+OFFSET = Pomak
+ROTATION = Rotacija
+SCALE = Razmjera
+COLOR_N = Boja %1
+DEFAULT_COLOR = Zadana boja
+COMMENT = Komentar
+DRAG_TOOLTIP = Držite za promjenu. Shift/Ctrl + točkić miša - promjena vrijednosti.
+
+# EDITING
+EDIT = Uredi
+EDIT_TOOLTIP = W / E / R - odmah željeni režim
+MOVE = Pomjeri
+MODE_TOOLTIP = %1 (%2 ili %3)
+CHANGES_APPLIED = Izmjene su primijenjene
+EDIT_CANCELED = Uređivanje je otkazano
+
+# ATTACH MESSAGES
+ADD_COMMENT = Dodaj komentar
+EDIT_COMMENT = Uredi komentar
+COMMENT_PROMPT = Komentar dodatka #%1 (do %2 znakova)
+NO_ATTACH = Nema kreiranog dodatka
+NO_FREE_SLOTS = Nema slobodnih slotova za dodatak
+SELECT_OBJECT_FIRST = Prvo odaberite objekat
+SELECT_OBJECT_FIRST_PROPS = Da postavite objekat, odaberite ga u svojstvima dodatka
+DUPLICATED = Objekat je dupliciran
+NO_SLOT_FOR_DUPLICATE = Nema slobodnog slota za duplikat
+NO_SLOT_FOR_SYMMETRY = Oslobodite jedan slot za simetriju objekta
+MOVED_TO_BONE = Dodatak je premješten na kost %1
+ASK_DELETE_ONE = Izbrisati ovaj dodatak?
+ASK_DELETE_SELECTED = Izbrisati sve odabrane dodatke (%1)?
+ASK_DELETE_ALL = Izbrisati sve dodatke?
+DELETED = Objekat je izbrisan
+ALL_DELETED = Svi dodaci su izbrisani
+
+# SYMMETRY
+SYMMETRY = Simetrija
+SYMMETRY_HINT = Preslikana kopija postavlja se na suprotnu kost u slobodan slot
+INVERT = Invertuj
+ROTATION_ONLY = Samo rotacija
+OFFSET_AND_ROTATION = Pomak i rotacija
+
+# MANUAL INPUT
+MANUAL_INPUT_TITLE = Ručni unos, odvojen zarezima
+MANUAL_INPUT_HINT = Objekat, Kost, fOffsetX, fOffsetY, fOffsetZ, fRotX, fRotY, fRotZ, fScaleX, fScaleY, fScaleZ, Color1, Color2
+ERR_NEED_OBJECT_BONE = Potrebno najmanje: Objekat, Kost
+ERR_INVALID_VALUE = Neispravna vrijednost: %1
+ERR_INVALID_BONE = Neispravan ID kosti
+
+# OBJECTS
+OBJECTS = Objekti
+OBJECT_MODEL = Model objekta
+OBJECT_BONE_INFO = Objekat %1, kost: %2
+TAB_SPECIFY = Navedi model
+TAB_SAVED = Omiljeni
+TAB_STANDARD = Standardni
+TAB_MODELS = Models
+MY_LIST = Moja lista
+ADD_TO_LIST = Na listu
+LIST_NAME_PLACEHOLDER = Naziv na listi
+SEARCH_ID_OR_MODEL = Pretraga: ID ili ime modela
+SEARCH_MODEL_IDS = Pretraga ID modela - IDEbase
+INVALID_OBJECT_MODEL = Model objekta nije dozvoljen
+INVALID_OBJECT_MODEL_SET = Naveden je neispravan model objekta
+OBJECT_MODEL_EXISTS = Model objekta s tim ID već postoji
+MODEL_NOT_IN_IDE = Model %1 nije pronađen u IDE
+
+# SKINS
+SKIN = Skin
+SKINS = Skinovi
+SKIN_LIST = Lista skinova
+SKIN_TOOLTIP = Desni klik - promijeni skin i izvezi
+
+# COLORS
+COLORS = Boje
+COLOR_LIST = Lista boja
+PALETTE = Paleta
+PALETTE_MENU = Paleta
+HEX_CODE = HEX kod (RRGGBB)
+PICK_FROM_SCREEN = Uzmi s ekrana
+SAVE_COLOR_TO_LIST = Sačuvaj na listu
+COLOR_IN_LIST = Već je na listi
+REMOVE_COLOR = Ukloni boju s objekta
+INVALID_HEX = Neispravan HEX kod boje
+COLOR_EXISTS = Boja s tim HEX kodom već postoji
+
+# ANIMATIONS
+ANIMATION = Animacija
+ANIMATIONS = Animacije
+ALL_SAMP_ANIMATIONS = Sve SA-MP animacije
+ANIM_SEARCH_PLACEHOLDER = Pretraga: PED, IDLE, 1189
+SELECT_ANIMATION = Odaberite animaciju
+IN_PLACE = U mjestu
+ANIMATION_EXISTS = Animacija s tim indeksom već postoji
+ANIM_NOT_IN_GAME_FILES = Animacija %1:%2 nije pronađena u datotekama igre (potreban anim/anim.img)
+
+# VIEWPORT
+VIEW = Pogled
+VIEW_FRONT = Sprijeda
+VIEW_BACK = Straga
+VIEW_LEFT = Slijeva
+VIEW_RIGHT = Zdesna
+VIEW_TOP = Odozgo
+VIEW_BOTTOM = Odozdo
+FLOOR = Pod
+CAMERA = Kamera
+FLY_SPEED = Brzina leta
+MOUSE_SENSITIVITY = Osjetljivost miša
+UNIT_MPS = %1 m/s
+VIEWPORT_HINT = Lijevi klik: odabir, rotacija | Desni klik + WASD/QE: let (Shift: brže) | Srednji klik: pomak | točkić: zum
+
+# BONES
+BONES = Kosti
+BONE_1 = Trup
+BONE_2 = Glava
+BONE_3 = Lijevo rame
+BONE_4 = Desno rame
+BONE_5 = Lijeva šaka
+BONE_6 = Desna šaka
+BONE_7 = Lijeva natkoljenica
+BONE_8 = Desna natkoljenica
+BONE_9 = Lijevo stopalo
+BONE_10 = Desno stopalo
+BONE_11 = Desna potkoljenica
+BONE_12 = Lijeva potkoljenica
+BONE_13 = Lijeva podlaktica
+BONE_14 = Desna podlaktica
+BONE_15 = Lijeva ključna kost
+BONE_16 = Desna ključna kost
+BONE_17 = Vrat
+BONE_18 = Vilica

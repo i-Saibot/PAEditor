@@ -1,0 +1,233 @@
+# PAEditor - Bahasa Indonesia
+
+LANGUAGE_NAME = Bahasa Indonesia
+
+# COMMON
+OK = OK
+YES = Ya
+NO = Tidak
+APPLY = Terapkan
+CANCEL = Batal
+CLOSE = Tutup
+SAVE = Simpan
+CREATE = Buat
+LOAD = Muat
+SET = Tetapkan
+CHANGE = Ubah
+DELETE = Hapus
+RESET = Atur ulang
+SEARCH_PLACEHOLDER = Cari
+NOT_SELECTED = Belum dipilih
+ABSENT = Tidak ada
+GRID_EMPTY = Tidak ada entri
+
+# STARTUP
+LOAD_UI = Menyiapkan antarmuka
+LOAD_DONE = Selesai
+CRASH_TITLE = Laporan kesalahan
+CRASH_REPORT = PAEditor mengalami crash pada sesi sebelumnya. Laporan kesalahan disimpan di:\n%1
+GAME_FILES_NOT_FOUND = File game tidak ditemukan di %1\n\ndata/gtasa: gtasa.img, gtasa.ide, player.img\nmodels: IMG, DFF, TXD, IFP, IDE kustom\n\n%2
+
+# LANGUAGE
+LANGUAGE = Bahasa
+CHOOSE_LANGUAGE = Pilih bahasa
+LANGUAGE_RESTART = Bahasa akan diterapkan setelah dimulai ulang.\nMulai ulang sekarang?
+
+# UPDATE
+CHECK_UPDATES = Periksa pembaruan
+UPDATE_TITLE = Pembaruan
+UPDATE = Perbarui
+LATER = Nanti
+UPDATE_AVAILABLE = Versi %1 tersedia
+UPDATE_LATEST = Versi terbaru sudah terpasang: %1
+UPDATE_RELEASE_PAGE = Halaman rilis
+UPDATE_MANUAL_ONLY = Rilis tidak memiliki file pembaruan. Halaman rilis akan dibuka di browser
+UPDATE_CHECK_FAILED = Gagal memeriksa pembaruan: %1
+UPDATE_FAILED = Pembaruan gagal: %1
+UPDATE_RENAME_FAILED = Gagal mengganti file eksekusi. Periksa izin tulis pada folder aplikasi
+UPDATE_UNPACK_FAILED = Gagal mengekstrak arsip pembaruan.
+
+# MENU
+PROJECT = Proyek
+CREATE_MENU = Buat
+LOAD_MENU = Muat
+CLOSE_PROJECT = Tutup proyek
+EXPORT = Ekspor
+EXPORT_TOOLTIP = Ekspor ke projects/export/<proyek>.txt
+EXPORT_SKIN = Skin
+UNDO_TOOLTIP = Urungkan (Ctrl+Z)
+REDO_TOOLTIP = Ulangi (Ctrl+Y)
+
+# PROJECTS
+PROJECTS_TITLE = Proyek PAEditor
+CREATE_PROJECT = Buat proyek
+LOAD_PROJECT = Muat proyek
+DATA_FOLDER = Folder data PAEditor
+DATA_FOLDER_HINT = Folder yang berisi projects
+PROJECT_NAME = Nama proyek
+PROJECT_NAME_PLACEHOLDER = Nama
+PROJECT_DETAILS = Objek: %1  ·  skin %2  ·  %3
+PROJECT_LIST_EMPTY = Daftar proyek kosong
+REMOVE_FROM_LIST = Hapus dari daftar
+ASK_REMOVE_PROJECT_FROM_LIST = Hapus “%1” dari daftar? File proyek tetap disimpan.
+PROJECT_CLOSED = Proyek saat ini ditutup
+NO_ACTIVE_PROJECT = Tidak ada proyek aktif
+NO_PROJECT_MESSAGE = Buat atau muat proyek dari menu “Proyek”
+
+# PROJECT ERRORS
+ENTER_PROJECT_NAME = Masukkan nama proyek
+PROJECT_NAME_TOO_LONG = Panjang nama maksimal: %1 karakter
+PROJECT_NAME_CHARS = Hanya huruf Latin, angka, dan _ yang diizinkan
+PROJECT_EXISTS = Proyek dengan nama ini sudah ada
+PROJECT_FILE_NOT_FOUND = File proyek tidak ditemukan
+PROJECT_FILE_WITH_NAME_NOT_FOUND = File proyek dengan nama ini tidak ditemukan
+PROJECT_FILE_BROKEN = File proyek tidak ditemukan atau rusak: %1
+CANNOT_OPEN = Gagal membuka %1
+WRITE_FAILED = Gagal menulis %1
+EXPORTED = Data diekspor: %1
+
+# ATTACH LIST
+ATTACH_LIST = Daftar attachment
+ATTACH_LIST_INFO = Ctrl/Shift - pilih beberapa attachment\nKlik kanan - menu, Del - hapus
+ADD_ATTACH = Tambah
+ATTACH_LIST_DELETE_ALL = Hapus semua
+DUPLICATE_MENU = Duplikat
+SYMMETRY_MENU = Simetri
+ADD_COMMENT_MENU = Tambah komentar
+EDIT_COMMENT_MENU = Ubah komentar
+
+# ATTACH PROPERTIES
+PROPERTIES_ATTACH_N = Properti attachment %1
+PROPERTIES_ATTACH_NOT_SELECTED = Properti - tidak ada attachment dipilih
+OBJECT = Objek
+BONE = Tulang
+OFFSET = Pergeseran
+ROTATION = Rotasi
+SCALE = Skala
+COLOR_N = Warna %1
+DEFAULT_COLOR = Warna bawaan
+COMMENT = Komentar
+DRAG_TOOLTIP = Tahan untuk mengubah. Shift/Ctrl + roda mouse - ubah nilai.
+
+# EDITING
+EDIT = Edit
+EDIT_TOOLTIP = W / E / R - langsung ke mode
+MOVE = Geser
+MODE_TOOLTIP = %1 (%2 atau %3)
+CHANGES_APPLIED = Perubahan diterapkan
+EDIT_CANCELED = Pengeditan dibatalkan
+
+# ATTACH MESSAGES
+ADD_COMMENT = Tambah komentar
+EDIT_COMMENT = Ubah komentar
+COMMENT_PROMPT = Komentar attachment #%1 (maksimal %2 karakter)
+NO_ATTACH = Belum ada attachment yang dibuat
+NO_FREE_SLOTS = Tidak ada slot attachment kosong
+SELECT_OBJECT_FIRST = Pilih objek terlebih dahulu
+SELECT_OBJECT_FIRST_PROPS = Untuk menetapkan objek, pilih di properti attachment
+DUPLICATED = Objek diduplikasi
+NO_SLOT_FOR_DUPLICATE = Tidak ada slot kosong untuk duplikat
+NO_SLOT_FOR_SYMMETRY = Kosongkan satu slot untuk mencerminkan objek
+MOVED_TO_BONE = Attachment dipindahkan ke tulang %1
+ASK_DELETE_ONE = Hapus attachment ini?
+ASK_DELETE_SELECTED = Hapus semua attachment yang dipilih (%1)?
+ASK_DELETE_ALL = Hapus semua attachment?
+DELETED = Objek dihapus
+ALL_DELETED = Semua attachment dihapus
+
+# SYMMETRY
+SYMMETRY = Simetri
+SYMMETRY_HINT = Salinan cermin ditempatkan pada tulang seberang di slot kosong
+INVERT = Balikkan
+ROTATION_ONLY = Hanya rotasi
+OFFSET_AND_ROTATION = Pergeseran dan rotasi
+
+# MANUAL INPUT
+MANUAL_INPUT_TITLE = Input manual, dipisahkan koma
+MANUAL_INPUT_HINT = Objek, Tulang, fOffsetX, fOffsetY, fOffsetZ, fRotX, fRotY, fRotZ, fScaleX, fScaleY, fScaleZ, Color1, Color2
+ERR_NEED_OBJECT_BONE = Minimal diperlukan: Objek, Tulang
+ERR_INVALID_VALUE = Nilai tidak valid: %1
+ERR_INVALID_BONE = ID tulang tidak valid
+
+# OBJECTS
+OBJECTS = Objek
+OBJECT_MODEL = Model objek
+OBJECT_BONE_INFO = Objek %1, tulang: %2
+TAB_SPECIFY = Tentukan model
+TAB_SAVED = Favorit
+TAB_STANDARD = Standar
+TAB_MODELS = Models
+MY_LIST = Daftar saya
+ADD_TO_LIST = Ke daftar
+LIST_NAME_PLACEHOLDER = Nama di daftar
+SEARCH_ID_OR_MODEL = Cari: ID atau nama model
+SEARCH_MODEL_IDS = Pencarian ID model - IDEbase
+INVALID_OBJECT_MODEL = Model objek tidak diizinkan
+INVALID_OBJECT_MODEL_SET = Model objek yang ditentukan tidak valid
+OBJECT_MODEL_EXISTS = Model objek dengan ID ini sudah ada
+MODEL_NOT_IN_IDE = Model %1 tidak ditemukan di IDE
+
+# SKINS
+SKIN = Skin
+SKINS = Skin
+SKIN_LIST = Daftar skin
+SKIN_TOOLTIP = Klik kanan - ganti skin dan ekspor
+
+# COLORS
+COLORS = Warna
+COLOR_LIST = Daftar warna
+PALETTE = Palet
+PALETTE_MENU = Palet
+HEX_CODE = Kode HEX (RRGGBB)
+PICK_FROM_SCREEN = Ambil dari layar
+SAVE_COLOR_TO_LIST = Simpan ke daftar
+COLOR_IN_LIST = Sudah ada di daftar
+REMOVE_COLOR = Hapus warna dari objek
+INVALID_HEX = Kode warna HEX tidak valid
+COLOR_EXISTS = Warna dengan kode HEX ini sudah ada
+
+# ANIMATIONS
+ANIMATION = Animasi
+ANIMATIONS = Animasi
+ALL_SAMP_ANIMATIONS = Semua animasi SA-MP
+ANIM_SEARCH_PLACEHOLDER = Cari: PED, IDLE, 1189
+SELECT_ANIMATION = Pilih animasi
+IN_PLACE = Di tempat
+ANIMATION_EXISTS = Animasi dengan indeks ini sudah ada
+ANIM_NOT_IN_GAME_FILES = Animasi %1:%2 tidak ditemukan di file game (perlu anim/anim.img)
+
+# VIEWPORT
+VIEW = Tampilan
+VIEW_FRONT = Depan
+VIEW_BACK = Belakang
+VIEW_LEFT = Kiri
+VIEW_RIGHT = Kanan
+VIEW_TOP = Atas
+VIEW_BOTTOM = Bawah
+FLOOR = Lantai
+CAMERA = Kamera
+FLY_SPEED = Kecepatan terbang
+MOUSE_SENSITIVITY = Sensitivitas mouse
+UNIT_MPS = %1 m/s
+VIEWPORT_HINT = Klik kiri: pilih, putar | Klik kanan + WASD/QE: terbang (Shift: lebih cepat) | Klik tengah: geser | roda: zoom
+
+# BONES
+BONES = Tulang
+BONE_1 = Batang tubuh
+BONE_2 = Kepala
+BONE_3 = Bahu kiri
+BONE_4 = Bahu kanan
+BONE_5 = Tangan kiri
+BONE_6 = Tangan kanan
+BONE_7 = Paha kiri
+BONE_8 = Paha kanan
+BONE_9 = Kaki kiri
+BONE_10 = Kaki kanan
+BONE_11 = Betis kanan
+BONE_12 = Betis kiri
+BONE_13 = Lengan bawah kiri
+BONE_14 = Lengan bawah kanan
+BONE_15 = Tulang selangka kiri
+BONE_16 = Tulang selangka kanan
+BONE_17 = Leher
+BONE_18 = Rahang

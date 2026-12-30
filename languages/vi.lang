@@ -1,0 +1,233 @@
+# PAEditor - Tiếng Việt
+
+LANGUAGE_NAME = Tiếng Việt
+
+# COMMON
+OK = OK
+YES = Có
+NO = Không
+APPLY = Áp dụng
+CANCEL = Hủy
+CLOSE = Đóng
+SAVE = Lưu
+CREATE = Tạo
+LOAD = Tải
+SET = Đặt
+CHANGE = Thay đổi
+DELETE = Xóa
+RESET = Đặt lại
+SEARCH_PLACEHOLDER = Tìm kiếm
+NOT_SELECTED = Chưa chọn
+ABSENT = Không có
+GRID_EMPTY = Không có mục nào
+
+# STARTUP
+LOAD_UI = Đang khởi tạo giao diện
+LOAD_DONE = Xong
+CRASH_TITLE = Báo cáo lỗi
+CRASH_REPORT = PAEditor đã bị lỗi trong lần chạy trước. Báo cáo lỗi được ghi tại:\n%1
+GAME_FILES_NOT_FOUND = Không tìm thấy tệp game trong %1\n\ndata/gtasa: gtasa.img, gtasa.ide, player.img\nmodels: IMG, DFF, TXD, IFP, IDE tùy chỉnh\n\n%2
+
+# LANGUAGE
+LANGUAGE = Ngôn ngữ
+CHOOSE_LANGUAGE = Chọn ngôn ngữ
+LANGUAGE_RESTART = Ngôn ngữ sẽ được áp dụng sau khi khởi động lại.\nKhởi động lại ngay?
+
+# UPDATE
+CHECK_UPDATES = Kiểm tra cập nhật
+UPDATE_TITLE = Cập nhật
+UPDATE = Cập nhật
+LATER = Để sau
+UPDATE_AVAILABLE = Đã có phiên bản %1
+UPDATE_LATEST = Đã cài phiên bản mới nhất: %1
+UPDATE_RELEASE_PAGE = Trang phát hành
+UPDATE_MANUAL_ONLY = Bản phát hành không có tệp cập nhật. Trang phát hành sẽ mở trong trình duyệt
+UPDATE_CHECK_FAILED = Không thể kiểm tra cập nhật: %1
+UPDATE_FAILED = Lỗi cập nhật: %1
+UPDATE_RENAME_FAILED = Không thể thay thế tệp thực thi. Kiểm tra quyền ghi vào thư mục ứng dụng
+UPDATE_UNPACK_FAILED = Không thể giải nén tệp cập nhật.
+
+# MENU
+PROJECT = Dự án
+CREATE_MENU = Tạo
+LOAD_MENU = Tải
+CLOSE_PROJECT = Đóng dự án
+EXPORT = Xuất
+EXPORT_TOOLTIP = Xuất ra projects/export/<dự án>.txt
+EXPORT_SKIN = Skin
+UNDO_TOOLTIP = Hoàn tác (Ctrl+Z)
+REDO_TOOLTIP = Làm lại (Ctrl+Y)
+
+# PROJECTS
+PROJECTS_TITLE = Dự án PAEditor
+CREATE_PROJECT = Tạo dự án
+LOAD_PROJECT = Tải dự án
+DATA_FOLDER = Thư mục dữ liệu PAEditor
+DATA_FOLDER_HINT = Thư mục chứa projects
+PROJECT_NAME = Tên dự án
+PROJECT_NAME_PLACEHOLDER = Tên
+PROJECT_DETAILS = Vật thể: %1  ·  skin %2  ·  %3
+PROJECT_LIST_EMPTY = Danh sách dự án trống
+REMOVE_FROM_LIST = Xóa khỏi danh sách
+ASK_REMOVE_PROJECT_FROM_LIST = Xóa “%1” khỏi danh sách? Tệp dự án vẫn được giữ lại.
+PROJECT_CLOSED = Đã đóng dự án hiện tại
+NO_ACTIVE_PROJECT = Không có dự án đang mở
+NO_PROJECT_MESSAGE = Tạo hoặc tải dự án từ menu “Dự án”
+
+# PROJECT ERRORS
+ENTER_PROJECT_NAME = Nhập tên dự án
+PROJECT_NAME_TOO_LONG = Độ dài tên tối đa: %1 ký tự
+PROJECT_NAME_CHARS = Chỉ cho phép chữ cái Latinh, chữ số và _
+PROJECT_EXISTS = Dự án có tên này đã tồn tại
+PROJECT_FILE_NOT_FOUND = Không tìm thấy tệp dự án
+PROJECT_FILE_WITH_NAME_NOT_FOUND = Không tìm thấy tệp dự án có tên này
+PROJECT_FILE_BROKEN = Tệp dự án không tồn tại hoặc bị hỏng: %1
+CANNOT_OPEN = Không thể mở %1
+WRITE_FAILED = Không thể ghi %1
+EXPORTED = Đã xuất dữ liệu: %1
+
+# ATTACH LIST
+ATTACH_LIST = Danh sách vật gắn
+ATTACH_LIST_INFO = Ctrl/Shift - chọn nhiều vật gắn\nChuột phải - menu, Del - xóa
+ADD_ATTACH = Thêm
+ATTACH_LIST_DELETE_ALL = Xóa tất cả
+DUPLICATE_MENU = Nhân bản
+SYMMETRY_MENU = Đối xứng
+ADD_COMMENT_MENU = Thêm ghi chú
+EDIT_COMMENT_MENU = Sửa ghi chú
+
+# ATTACH PROPERTIES
+PROPERTIES_ATTACH_N = Thuộc tính vật gắn %1
+PROPERTIES_ATTACH_NOT_SELECTED = Thuộc tính - chưa chọn vật gắn
+OBJECT = Vật thể
+BONE = Xương
+OFFSET = Độ lệch
+ROTATION = Xoay
+SCALE = Tỷ lệ
+COLOR_N = Màu %1
+DEFAULT_COLOR = Màu mặc định
+COMMENT = Ghi chú
+DRAG_TOOLTIP = Giữ để thay đổi. Shift/Ctrl + con lăn chuột - đổi giá trị.
+
+# EDITING
+EDIT = Chỉnh sửa
+EDIT_TOOLTIP = W / E / R - chuyển thẳng sang chế độ
+MOVE = Di chuyển
+MODE_TOOLTIP = %1 (%2 hoặc %3)
+CHANGES_APPLIED = Đã áp dụng thay đổi
+EDIT_CANCELED = Đã hủy chỉnh sửa
+
+# ATTACH MESSAGES
+ADD_COMMENT = Thêm ghi chú
+EDIT_COMMENT = Sửa ghi chú
+COMMENT_PROMPT = Ghi chú cho vật gắn #%1 (tối đa %2 ký tự)
+NO_ATTACH = Chưa có vật gắn nào
+NO_FREE_SLOTS = Không còn ô trống cho vật gắn
+SELECT_OBJECT_FIRST = Hãy chọn vật thể trước
+SELECT_OBJECT_FIRST_PROPS = Để đặt vật thể, hãy chọn trong thuộc tính vật gắn
+DUPLICATED = Đã nhân bản vật thể
+NO_SLOT_FOR_DUPLICATE = Không có ô trống để nhân bản
+NO_SLOT_FOR_SYMMETRY = Giải phóng một ô để lấy đối xứng vật thể
+MOVED_TO_BONE = Đã chuyển vật gắn sang xương %1
+ASK_DELETE_ONE = Xóa vật gắn này?
+ASK_DELETE_SELECTED = Xóa tất cả vật gắn đã chọn (%1)?
+ASK_DELETE_ALL = Xóa tất cả vật gắn?
+DELETED = Đã xóa vật thể
+ALL_DELETED = Đã xóa tất cả vật gắn
+
+# SYMMETRY
+SYMMETRY = Đối xứng
+SYMMETRY_HINT = Bản đối xứng được đặt vào xương đối diện ở ô trống
+INVERT = Đảo ngược
+ROTATION_ONLY = Chỉ xoay
+OFFSET_AND_ROTATION = Độ lệch và xoay
+
+# MANUAL INPUT
+MANUAL_INPUT_TITLE = Nhập thủ công, ngăn cách bằng dấu phẩy
+MANUAL_INPUT_HINT = Vật thể, Xương, fOffsetX, fOffsetY, fOffsetZ, fRotX, fRotY, fRotZ, fScaleX, fScaleY, fScaleZ, Color1, Color2
+ERR_NEED_OBJECT_BONE = Cần tối thiểu: Vật thể, Xương
+ERR_INVALID_VALUE = Giá trị không hợp lệ: %1
+ERR_INVALID_BONE = ID xương không hợp lệ
+
+# OBJECTS
+OBJECTS = Vật thể
+OBJECT_MODEL = Model vật thể
+OBJECT_BONE_INFO = Vật thể %1, xương: %2
+TAB_SPECIFY = Chỉ định model
+TAB_SAVED = Yêu thích
+TAB_STANDARD = Tiêu chuẩn
+TAB_MODELS = Models
+MY_LIST = Danh sách của tôi
+ADD_TO_LIST = Vào danh sách
+LIST_NAME_PLACEHOLDER = Tên trong danh sách
+SEARCH_ID_OR_MODEL = Tìm: ID hoặc tên model
+SEARCH_MODEL_IDS = Tìm ID model - IDEbase
+INVALID_OBJECT_MODEL = Model vật thể không được phép
+INVALID_OBJECT_MODEL_SET = Model vật thể được chỉ định không hợp lệ
+OBJECT_MODEL_EXISTS = Model vật thể với ID này đã tồn tại
+MODEL_NOT_IN_IDE = Không tìm thấy model %1 trong IDE
+
+# SKINS
+SKIN = Skin
+SKINS = Skin
+SKIN_LIST = Danh sách skin
+SKIN_TOOLTIP = Chuột phải - đổi skin và xuất
+
+# COLORS
+COLORS = Màu sắc
+COLOR_LIST = Danh sách màu
+PALETTE = Bảng màu
+PALETTE_MENU = Bảng màu
+HEX_CODE = Mã HEX (RRGGBB)
+PICK_FROM_SCREEN = Lấy từ màn hình
+SAVE_COLOR_TO_LIST = Lưu vào danh sách
+COLOR_IN_LIST = Đã có trong danh sách
+REMOVE_COLOR = Bỏ màu khỏi vật thể
+INVALID_HEX = Mã màu HEX không hợp lệ
+COLOR_EXISTS = Màu có mã HEX này đã tồn tại
+
+# ANIMATIONS
+ANIMATION = Hoạt ảnh
+ANIMATIONS = Hoạt ảnh
+ALL_SAMP_ANIMATIONS = Tất cả hoạt ảnh SA-MP
+ANIM_SEARCH_PLACEHOLDER = Tìm: PED, IDLE, 1189
+SELECT_ANIMATION = Chọn hoạt ảnh
+IN_PLACE = Tại chỗ
+ANIMATION_EXISTS = Hoạt ảnh có chỉ số này đã tồn tại
+ANIM_NOT_IN_GAME_FILES = Không tìm thấy hoạt ảnh %1:%2 trong tệp game (cần anim/anim.img)
+
+# VIEWPORT
+VIEW = Góc nhìn
+VIEW_FRONT = Phía trước
+VIEW_BACK = Phía sau
+VIEW_LEFT = Bên trái
+VIEW_RIGHT = Bên phải
+VIEW_TOP = Phía trên
+VIEW_BOTTOM = Phía dưới
+FLOOR = Sàn
+CAMERA = Camera
+FLY_SPEED = Tốc độ bay
+MOUSE_SENSITIVITY = Độ nhạy chuột
+UNIT_MPS = %1 m/s
+VIEWPORT_HINT = Chuột trái: chọn, xoay | Chuột phải + WASD/QE: bay (Shift: nhanh hơn) | Chuột giữa: kéo | con lăn: thu phóng
+
+# BONES
+BONES = Xương
+BONE_1 = Thân
+BONE_2 = Đầu
+BONE_3 = Vai trái
+BONE_4 = Vai phải
+BONE_5 = Bàn tay trái
+BONE_6 = Bàn tay phải
+BONE_7 = Đùi trái
+BONE_8 = Đùi phải
+BONE_9 = Bàn chân trái
+BONE_10 = Bàn chân phải
+BONE_11 = Bắp chân phải
+BONE_12 = Bắp chân trái
+BONE_13 = Cẳng tay trái
+BONE_14 = Cẳng tay phải
+BONE_15 = Xương đòn trái
+BONE_16 = Xương đòn phải
+BONE_17 = Cổ
+BONE_18 = Hàm

@@ -1,0 +1,62 @@
+QTabWidget#DialogProjectTabs::pane
+{
+	border: none;
+	padding-top: 14px;
+}
+
+QTabWidget#DialogProjectTabs::tab-bar
+{
+	alignment: center;
+}
+
+QTabWidget#DialogProjectTabs QTabBar
+{
+	background: transparent;
+}
+
+QTabWidget#DialogProjectTabs QTabBar::tab
+{
+	background: #2a2a2a;
+	color: #9a9a9a;
+	border: 1px solid #383838;
+	padding: 7px 18px;
+	font-weight: 600;
+	min-width: 120px;
+}
+
+QTabWidget#DialogProjectTabs QTabBar::tab:first
+{
+	border-top-left-radius: 7px;
+	border-bottom-left-radius: 7px;
+}
+
+QTabWidget#DialogProjectTabs QTabBar::tab:last
+{
+	border-top-right-radius: 7px;
+	border-bottom-right-radius: 7px;
+	border-left: none;
+}
+
+QTabWidget#DialogProjectTabs QTabBar::tab:hover
+{
+	color: #e0e0e0;
+	background: #323232;
+}
+
+QTabWidget#DialogProjectTabs QTabBar::tab:selected
+{
+	background: #444444;
+	color: #ffffff;
+	border-color: #4e4e4e;
+}
+
+QListWidget#DialogProjectList::item
+{
+	padding: 0;
+	border-radius: 6px;
+}
+
+QListWidget#DialogProjectList::item:selected
+{
+	background: #3d3d3d;
+}

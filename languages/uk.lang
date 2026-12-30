@@ -1,0 +1,233 @@
+# PAEditor - Українська
+
+LANGUAGE_NAME = Українська
+
+# COMMON
+OK = Прийняти
+YES = Так
+NO = Ні
+APPLY = Застосувати
+CANCEL = Скасувати
+CLOSE = Закрити
+SAVE = Зберегти
+CREATE = Створити
+LOAD = Завантажити
+SET = Встановити
+CHANGE = Змінити
+DELETE = Видалити
+RESET = Скинути
+SEARCH_PLACEHOLDER = Пошук
+NOT_SELECTED = Не вибрано
+ABSENT = Відсутній
+GRID_EMPTY = Немає записів
+
+# STARTUP
+LOAD_UI = Ініціалізація інтерфейсу
+LOAD_DONE = Готово
+CRASH_TITLE = Звіт про помилку
+CRASH_REPORT = Під час попереднього запуску PAEditor стався збій. Звіт про помилку записано в:\n%1
+GAME_FILES_NOT_FOUND = Не знайдено файли гри в %1\n\ndata/gtasa: gtasa.img, gtasa.ide, player.img\nmodels: власні IMG, DFF, TXD, IFP, IDE\n\n%2
+
+# LANGUAGE
+LANGUAGE = Мова
+CHOOSE_LANGUAGE = Виберіть мову
+LANGUAGE_RESTART = Мову буде застосовано після перезапуску.\nПерезапустити зараз?
+
+# UPDATE
+CHECK_UPDATES = Перевірити оновлення
+UPDATE_TITLE = Оновлення
+UPDATE = Оновити
+LATER = Пізніше
+UPDATE_AVAILABLE = Доступна версія %1
+UPDATE_LATEST = Встановлено останню версію: %1
+UPDATE_RELEASE_PAGE = Сторінка релізу
+UPDATE_MANUAL_ONLY = У релізі немає файлу оновлення. Сторінка релізу відкриється в браузері
+UPDATE_CHECK_FAILED = Не вдалося перевірити оновлення: %1
+UPDATE_FAILED = Помилка оновлення: %1
+UPDATE_RENAME_FAILED = Не вдалося замінити виконуваний файл. Перевірте права на запис у папку застосунку
+UPDATE_UNPACK_FAILED = Не вдалося розпакувати архів оновлення.
+
+# MENU
+PROJECT = Проєкт
+CREATE_MENU = Створити
+LOAD_MENU = Завантажити
+CLOSE_PROJECT = Закрити проєкт
+EXPORT = Експорт
+EXPORT_TOOLTIP = Експорт у projects/export/<проєкт>.txt
+EXPORT_SKIN = Скін
+UNDO_TOOLTIP = Скасувати (Ctrl+Z)
+REDO_TOOLTIP = Повторити (Ctrl+Y)
+
+# PROJECTS
+PROJECTS_TITLE = Проєкти PAEditor
+CREATE_PROJECT = Створити проєкт
+LOAD_PROJECT = Завантажити проєкт
+DATA_FOLDER = Папка даних PAEditor
+DATA_FOLDER_HINT = Папка, в якій лежать projects
+PROJECT_NAME = Назва проєкту
+PROJECT_NAME_PLACEHOLDER = Назва
+PROJECT_DETAILS = Об’єктів: %1  ·  скін %2  ·  %3
+PROJECT_LIST_EMPTY = Список проєктів порожній
+REMOVE_FROM_LIST = Видалити зі списку
+ASK_REMOVE_PROJECT_FROM_LIST = Видалити «%1» зі списку? Файл проєкту залишиться.
+PROJECT_CLOSED = Поточний проєкт закрито
+NO_ACTIVE_PROJECT = Немає активного проєкту
+NO_PROJECT_MESSAGE = Створіть або завантажте проєкт через меню «Проєкт»
+
+# PROJECT ERRORS
+ENTER_PROJECT_NAME = Введіть назву проєкту
+PROJECT_NAME_TOO_LONG = Максимальна довжина назви — %1 символи
+PROJECT_NAME_CHARS = Допустимі лише латинські літери, цифри та _
+PROJECT_EXISTS = Проєкт із такою назвою вже існує
+PROJECT_FILE_NOT_FOUND = Файл проєкту не знайдено
+PROJECT_FILE_WITH_NAME_NOT_FOUND = Файл проєкту з указаною назвою не знайдено
+PROJECT_FILE_BROKEN = Файл проєкту не знайдено або пошкоджено: %1
+CANNOT_OPEN = Не вдалося відкрити %1
+WRITE_FAILED = Не вдалося записати %1
+EXPORTED = Дані експортовано: %1
+
+# ATTACH LIST
+ATTACH_LIST = Список атачів
+ATTACH_LIST_INFO = Ctrl/Shift - вибрати кілька атачів\nПКМ - меню, Del - видалити
+ADD_ATTACH = Додати
+ATTACH_LIST_DELETE_ALL = Видалити всі
+DUPLICATE_MENU = Дублювати
+SYMMETRY_MENU = Симетрія
+ADD_COMMENT_MENU = Додати коментар
+EDIT_COMMENT_MENU = Змінити коментар
+
+# ATTACH PROPERTIES
+PROPERTIES_ATTACH_N = Властивості атача %1
+PROPERTIES_ATTACH_NOT_SELECTED = Властивості - атач не вибрано
+OBJECT = Об’єкт
+BONE = Кістка
+OFFSET = Зміщення
+ROTATION = Поворот
+SCALE = Масштаб
+COLOR_N = Колір %1
+DEFAULT_COLOR = Колір за замовчуванням
+COMMENT = Коментар
+DRAG_TOOLTIP = Утримуйте для зміни. Shift/Ctrl + колесо миші - зміна значення.
+
+# EDITING
+EDIT = Редагувати
+EDIT_TOOLTIP = W / E / R - одразу потрібний режим
+MOVE = Зсув
+MODE_TOOLTIP = %1 (%2 або %3)
+CHANGES_APPLIED = Зміни застосовано
+EDIT_CANCELED = Редагування скасовано
+
+# ATTACH MESSAGES
+ADD_COMMENT = Додати коментар
+EDIT_COMMENT = Змінити коментар
+COMMENT_PROMPT = Коментар атача #%1 (до %2 символів)
+NO_ATTACH = Створений атач відсутній
+NO_FREE_SLOTS = Немає вільних слотів для атача
+SELECT_OBJECT_FIRST = Спочатку виберіть об’єкт
+SELECT_OBJECT_FIRST_PROPS = Щоб встановити об’єкт, виберіть його у властивостях атача
+DUPLICATED = Об’єкт продубльовано
+NO_SLOT_FOR_DUPLICATE = Немає вільного слота для дубліката
+NO_SLOT_FOR_SYMMETRY = Щоб зробити симетрію об’єкта, звільніть один слот
+MOVED_TO_BONE = Атач перенесено на кістку %1
+ASK_DELETE_ONE = Видалити цей атач?
+ASK_DELETE_SELECTED = Видалити всі вибрані атачі (%1)?
+ASK_DELETE_ALL = Видалити всі атачі?
+DELETED = Об’єкт видалено
+ALL_DELETED = Усі атачі видалено
+
+# SYMMETRY
+SYMMETRY = Симетрія
+SYMMETRY_HINT = Віддзеркалена копія ставиться на протилежну кістку у вільний слот
+INVERT = Інвертувати
+ROTATION_ONLY = Лише поворот
+OFFSET_AND_ROTATION = Зміщення та поворот
+
+# MANUAL INPUT
+MANUAL_INPUT_TITLE = Введення вручну, через кому
+MANUAL_INPUT_HINT = Об’єкт, Кістка, fOffsetX, fOffsetY, fOffsetZ, fRotX, fRotY, fRotZ, fScaleX, fScaleY, fScaleZ, Color1, Color2
+ERR_NEED_OBJECT_BONE = Потрібно щонайменше: Об’єкт, Кістка
+ERR_INVALID_VALUE = Неправильне значення: %1
+ERR_INVALID_BONE = Неправильний ID кістки
+
+# OBJECTS
+OBJECTS = Об’єкти
+OBJECT_MODEL = Модель об’єкта
+OBJECT_BONE_INFO = Об’єкт %1, кістка: %2
+TAB_SPECIFY = Вказати модель
+TAB_SAVED = Обране
+TAB_STANDARD = Стандартні
+TAB_MODELS = Models
+MY_LIST = Мій список
+ADD_TO_LIST = До списку
+LIST_NAME_PLACEHOLDER = Назва для списку
+SEARCH_ID_OR_MODEL = Пошук: ID або назва моделі
+SEARCH_MODEL_IDS = Пошук ID моделей - IDEbase
+INVALID_OBJECT_MODEL = Модель об’єкта неприпустима
+INVALID_OBJECT_MODEL_SET = Указано неправильну модель об’єкта
+OBJECT_MODEL_EXISTS = Модель об’єкта з таким ID вже існує
+MODEL_NOT_IN_IDE = Модель %1 не знайдено в IDE
+
+# SKINS
+SKIN = Скін
+SKINS = Скіни
+SKIN_LIST = Список скінів
+SKIN_TOOLTIP = ПКМ - змінити скін та експортувати
+
+# COLORS
+COLORS = Кольори
+COLOR_LIST = Список кольорів
+PALETTE = Палітра
+PALETTE_MENU = Палітра
+HEX_CODE = HEX-код (RRGGBB)
+PICK_FROM_SCREEN = Взяти з екрана
+SAVE_COLOR_TO_LIST = Зберегти до списку
+COLOR_IN_LIST = Вже у списку
+REMOVE_COLOR = Прибрати колір з об’єкта
+INVALID_HEX = Некоректний HEX-код кольору
+COLOR_EXISTS = Колір із таким HEX-кодом вже існує
+
+# ANIMATIONS
+ANIMATION = Анімація
+ANIMATIONS = Анімації
+ALL_SAMP_ANIMATIONS = Усі анімації SA-MP
+ANIM_SEARCH_PLACEHOLDER = Пошук: PED, IDLE, 1189
+SELECT_ANIMATION = Виберіть анімацію
+IN_PLACE = На місці
+ANIMATION_EXISTS = Анімація з таким індексом вже існує
+ANIM_NOT_IN_GAME_FILES = Анімацію %1:%2 не знайдено у файлах гри (потрібен anim/anim.img)
+
+# VIEWPORT
+VIEW = Вигляд
+VIEW_FRONT = Спереду
+VIEW_BACK = Ззаду
+VIEW_LEFT = Зліва
+VIEW_RIGHT = Справа
+VIEW_TOP = Зверху
+VIEW_BOTTOM = Знизу
+FLOOR = Підлога
+CAMERA = Камера
+FLY_SPEED = Швидкість польоту
+MOUSE_SENSITIVITY = Чутливість миші
+UNIT_MPS = %1 м/с
+VIEWPORT_HINT = ЛКМ: вибір, обертання | ПКМ + WASD/QE: політ (Shift: швидше) | СКМ: зсув | колесо: зум
+
+# BONES
+BONES = Кістки
+BONE_1 = Торс
+BONE_2 = Голова
+BONE_3 = Ліве плече
+BONE_4 = Праве плече
+BONE_5 = Ліва кисть
+BONE_6 = Права кисть
+BONE_7 = Ліве стегно
+BONE_8 = Праве стегно
+BONE_9 = Ліва стопа
+BONE_10 = Права стопа
+BONE_11 = Права гомілка
+BONE_12 = Ліва гомілка
+BONE_13 = Ліве передпліччя
+BONE_14 = Праве передпліччя
+BONE_15 = Ліва ключиця
+BONE_16 = Права ключиця
+BONE_17 = Шия
+BONE_18 = Щелепа

@@ -1,0 +1,233 @@
+# PAEditor - Română
+
+LANGUAGE_NAME = Română
+
+# COMMON
+OK = OK
+YES = Da
+NO = Nu
+APPLY = Aplică
+CANCEL = Anulează
+CLOSE = Închide
+SAVE = Salvează
+CREATE = Creează
+LOAD = Încarcă
+SET = Setează
+CHANGE = Schimbă
+DELETE = Șterge
+RESET = Resetează
+SEARCH_PLACEHOLDER = Căutare
+NOT_SELECTED = Neselectat
+ABSENT = Niciunul
+GRID_EMPTY = Fără înregistrări
+
+# STARTUP
+LOAD_UI = Inițializare interfață
+LOAD_DONE = Gata
+CRASH_TITLE = Raport de eroare
+CRASH_REPORT = PAEditor s-a oprit neașteptat la rularea anterioară. Raportul de eroare a fost scris în:\n%1
+GAME_FILES_NOT_FOUND = Fișierele jocului nu au fost găsite în %1\n\ndata/gtasa: gtasa.img, gtasa.ide, player.img\nmodels: IMG, DFF, TXD, IFP, IDE proprii\n\n%2
+
+# LANGUAGE
+LANGUAGE = Limbă
+CHOOSE_LANGUAGE = Selectați limba
+LANGUAGE_RESTART = Limba va fi aplicată după repornire.\nReporniți acum?
+
+# UPDATE
+CHECK_UPDATES = Caută actualizări
+UPDATE_TITLE = Actualizare
+UPDATE = Actualizează
+LATER = Mai târziu
+UPDATE_AVAILABLE = Versiunea %1 este disponibilă
+UPDATE_LATEST = Ultima versiune instalată: %1
+UPDATE_RELEASE_PAGE = Pagina versiunii
+UPDATE_MANUAL_ONLY = Versiunea nu are fișier de actualizare. Pagina ei se va deschide în browser
+UPDATE_CHECK_FAILED = Verificarea actualizărilor a eșuat: %1
+UPDATE_FAILED = Actualizarea a eșuat: %1
+UPDATE_RENAME_FAILED = Executabilul nu a putut fi înlocuit. Verificați drepturile de scriere în folderul aplicației
+UPDATE_UNPACK_FAILED = Arhiva de actualizare nu a putut fi dezarhivată.
+
+# MENU
+PROJECT = Proiect
+CREATE_MENU = Creează
+LOAD_MENU = Încarcă
+CLOSE_PROJECT = Închide proiectul
+EXPORT = Exportă
+EXPORT_TOOLTIP = Exportă în projects/export/<proiect>.txt
+EXPORT_SKIN = Skin
+UNDO_TOOLTIP = Anulează (Ctrl+Z)
+REDO_TOOLTIP = Refă (Ctrl+Y)
+
+# PROJECTS
+PROJECTS_TITLE = Proiecte PAEditor
+CREATE_PROJECT = Creează proiect
+LOAD_PROJECT = Încarcă proiect
+DATA_FOLDER = Folderul de date PAEditor
+DATA_FOLDER_HINT = Folderul care conține projects
+PROJECT_NAME = Numele proiectului
+PROJECT_NAME_PLACEHOLDER = Nume
+PROJECT_DETAILS = Obiecte: %1  ·  skin %2  ·  %3
+PROJECT_LIST_EMPTY = Lista de proiecte este goală
+REMOVE_FROM_LIST = Elimină din listă
+ASK_REMOVE_PROJECT_FROM_LIST = Eliminați „%1” din listă? Fișierul proiectului va fi păstrat.
+PROJECT_CLOSED = Proiectul curent a fost închis
+NO_ACTIVE_PROJECT = Niciun proiect activ
+NO_PROJECT_MESSAGE = Creați sau încărcați un proiect din meniul „Proiect”
+
+# PROJECT ERRORS
+ENTER_PROJECT_NAME = Introduceți numele proiectului
+PROJECT_NAME_TOO_LONG = Lungimea maximă a numelui: %1 caractere
+PROJECT_NAME_CHARS = Sunt permise doar litere latine, cifre și _
+PROJECT_EXISTS = Există deja un proiect cu acest nume
+PROJECT_FILE_NOT_FOUND = Fișierul proiectului nu a fost găsit
+PROJECT_FILE_WITH_NAME_NOT_FOUND = Nu există fișier de proiect cu acest nume
+PROJECT_FILE_BROKEN = Fișierul proiectului lipsește sau este deteriorat: %1
+CANNOT_OPEN = Nu s-a putut deschide %1
+WRITE_FAILED = Nu s-a putut scrie %1
+EXPORTED = Date exportate: %1
+
+# ATTACH LIST
+ATTACH_LIST = Lista atașamentelor
+ATTACH_LIST_INFO = Ctrl/Shift - selectare multiplă\nClic dreapta - meniu, Del - șterge
+ADD_ATTACH = Adaugă
+ATTACH_LIST_DELETE_ALL = Șterge tot
+DUPLICATE_MENU = Duplică
+SYMMETRY_MENU = Simetrie
+ADD_COMMENT_MENU = Adaugă comentariu
+EDIT_COMMENT_MENU = Editează comentariul
+
+# ATTACH PROPERTIES
+PROPERTIES_ATTACH_N = Proprietățile atașamentului %1
+PROPERTIES_ATTACH_NOT_SELECTED = Proprietăți - niciun atașament selectat
+OBJECT = Obiect
+BONE = Os
+OFFSET = Deplasare
+ROTATION = Rotație
+SCALE = Scară
+COLOR_N = Culoarea %1
+DEFAULT_COLOR = Culoare implicită
+COMMENT = Comentariu
+DRAG_TOOLTIP = Țineți apăsat pentru a modifica. Shift/Ctrl + rotița mouse-ului - modificarea valorii.
+
+# EDITING
+EDIT = Editează
+EDIT_TOOLTIP = W / E / R - direct în modul dorit
+MOVE = Mută
+MODE_TOOLTIP = %1 (%2 sau %3)
+CHANGES_APPLIED = Modificări aplicate
+EDIT_CANCELED = Editare anulată
+
+# ATTACH MESSAGES
+ADD_COMMENT = Adaugă comentariu
+EDIT_COMMENT = Editează comentariul
+COMMENT_PROMPT = Comentariu pentru atașamentul #%1 (până la %2 caractere)
+NO_ATTACH = Niciun atașament creat
+NO_FREE_SLOTS = Nu există sloturi libere pentru atașament
+SELECT_OBJECT_FIRST = Selectați mai întâi un obiect
+SELECT_OBJECT_FIRST_PROPS = Pentru a seta obiectul, selectați-l în proprietățile atașamentului
+DUPLICATED = Obiect duplicat
+NO_SLOT_FOR_DUPLICATE = Niciun slot liber pentru duplicat
+NO_SLOT_FOR_SYMMETRY = Eliberați un slot pentru a oglindi obiectul
+MOVED_TO_BONE = Atașament mutat pe osul %1
+ASK_DELETE_ONE = Ștergeți acest atașament?
+ASK_DELETE_SELECTED = Ștergeți toate atașamentele selectate (%1)?
+ASK_DELETE_ALL = Ștergeți toate atașamentele?
+DELETED = Obiect șters
+ALL_DELETED = Toate atașamentele au fost șterse
+
+# SYMMETRY
+SYMMETRY = Simetrie
+SYMMETRY_HINT = Copia oglindită este pusă pe osul opus într-un slot liber
+INVERT = Inversează
+ROTATION_ONLY = Doar rotația
+OFFSET_AND_ROTATION = Deplasare și rotație
+
+# MANUAL INPUT
+MANUAL_INPUT_TITLE = Introducere manuală, separată prin virgule
+MANUAL_INPUT_HINT = Obiect, Os, fOffsetX, fOffsetY, fOffsetZ, fRotX, fRotY, fRotZ, fScaleX, fScaleY, fScaleZ, Color1, Color2
+ERR_NEED_OBJECT_BONE = Necesar minim: Obiect, Os
+ERR_INVALID_VALUE = Valoare nevalidă: %1
+ERR_INVALID_BONE = ID de os nevalid
+
+# OBJECTS
+OBJECTS = Obiecte
+OBJECT_MODEL = Modelul obiectului
+OBJECT_BONE_INFO = Obiect %1, os: %2
+TAB_SPECIFY = Indică modelul
+TAB_SAVED = Favorite
+TAB_STANDARD = Standard
+TAB_MODELS = Models
+MY_LIST = Lista mea
+ADD_TO_LIST = Adaugă în listă
+LIST_NAME_PLACEHOLDER = Nume în listă
+SEARCH_ID_OR_MODEL = Căutare: ID sau numele modelului
+SEARCH_MODEL_IDS = Căutare ID modele - IDEbase
+INVALID_OBJECT_MODEL = Model de obiect nepermis
+INVALID_OBJECT_MODEL_SET = A fost indicat un model de obiect nevalid
+OBJECT_MODEL_EXISTS = Există deja un model de obiect cu acest ID
+MODEL_NOT_IN_IDE = Modelul %1 nu a fost găsit în IDE
+
+# SKINS
+SKIN = Skin
+SKINS = Skinuri
+SKIN_LIST = Lista skinurilor
+SKIN_TOOLTIP = Clic dreapta - schimbă skinul și exportă
+
+# COLORS
+COLORS = Culori
+COLOR_LIST = Lista culorilor
+PALETTE = Paletă
+PALETTE_MENU = Paletă
+HEX_CODE = Cod HEX (RRGGBB)
+PICK_FROM_SCREEN = Preia de pe ecran
+SAVE_COLOR_TO_LIST = Salvează în listă
+COLOR_IN_LIST = Deja în listă
+REMOVE_COLOR = Elimină culoarea de pe obiect
+INVALID_HEX = Cod HEX de culoare nevalid
+COLOR_EXISTS = Există deja o culoare cu acest cod HEX
+
+# ANIMATIONS
+ANIMATION = Animație
+ANIMATIONS = Animații
+ALL_SAMP_ANIMATIONS = Toate animațiile SA-MP
+ANIM_SEARCH_PLACEHOLDER = Căutare: PED, IDLE, 1189
+SELECT_ANIMATION = Selectați o animație
+IN_PLACE = Pe loc
+ANIMATION_EXISTS = Există deja o animație cu acest index
+ANIM_NOT_IN_GAME_FILES = Animația %1:%2 nu a fost găsită în fișierele jocului (necesită anim/anim.img)
+
+# VIEWPORT
+VIEW = Vedere
+VIEW_FRONT = Față
+VIEW_BACK = Spate
+VIEW_LEFT = Stânga
+VIEW_RIGHT = Dreapta
+VIEW_TOP = Sus
+VIEW_BOTTOM = Jos
+FLOOR = Podea
+CAMERA = Cameră
+FLY_SPEED = Viteza de zbor
+MOUSE_SENSITIVITY = Sensibilitatea mouse-ului
+UNIT_MPS = %1 m/s
+VIEWPORT_HINT = Clic stânga: selectare, rotire | Clic dreapta + WASD/QE: zbor (Shift: mai rapid) | Clic mijloc: deplasare | rotiță: zoom
+
+# BONES
+BONES = Oase
+BONE_1 = Trunchi
+BONE_2 = Cap
+BONE_3 = Umărul stâng
+BONE_4 = Umărul drept
+BONE_5 = Mâna stângă
+BONE_6 = Mâna dreaptă
+BONE_7 = Coapsa stângă
+BONE_8 = Coapsa dreaptă
+BONE_9 = Laba piciorului stâng
+BONE_10 = Laba piciorului drept
+BONE_11 = Gamba dreaptă
+BONE_12 = Gamba stângă
+BONE_13 = Antebrațul stâng
+BONE_14 = Antebrațul drept
+BONE_15 = Clavicula stângă
+BONE_16 = Clavicula dreaptă
+BONE_17 = Gât
+BONE_18 = Maxilar
