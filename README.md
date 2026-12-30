@@ -2,7 +2,7 @@
 
 # 🛠️ PAEditor
 
-**Desktop editor for attachments (objects on a skin)**<br>
+**Desktop editor for attachments**<br>
 3D viewport · projects · export · animations · custom models
 
 [![release](https://img.shields.io/github/v/release/i-Saibot/PAEditor?include_prereleases)](https://github.com/i-Saibot/PAEditor/releases)
