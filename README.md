@@ -18,7 +18,9 @@
 <img src="https://raw.githubusercontent.com/i-Saibot/PAEditor/main/imgs/main.gif" width="600" alt="PAEditor demo">
 </p>
 
-**Languages:** Беларускі, Български, English, Español, Bahasa Indonesia, Italiano, Polski, Português, Русский, Română, Српски, Türkçe, Українська, Tiếng Việt
+---
+
+🌐 **Languages:** Беларускі, Български, English, Español, Bahasa Indonesia, Italiano, Polski, Português, Русский, Română, Српски, Türkçe, Українська, Tiếng Việt
 
 ---
 
