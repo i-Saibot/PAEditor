@@ -107,43 +107,43 @@ models/
 #### Main window
 
 <p align="center">
-<a href="imgs/1.png"><img src="https://raw.githubusercontent.com/i-Saibot/PAEditor/main/imgs/1.png" width="49%" alt="Screenshot 1"></a>
-<a href="imgs/2.png"><img src="https://raw.githubusercontent.com/i-Saibot/PAEditor/main/imgs/2.png" width="49%" alt="Screenshot 2"></a>
+<a href="https://raw.githubusercontent.com/i-Saibot/PAEditor/main/imgs/1.png"><img src="https://raw.githubusercontent.com/i-Saibot/PAEditor/main/imgs/1.png" width="49%" alt="Screenshot 1"></a>
+<a href="https://raw.githubusercontent.com/i-Saibot/PAEditor/main/imgs/2.png"><img src="https://raw.githubusercontent.com/i-Saibot/PAEditor/main/imgs/2.png" width="49%" alt="Screenshot 2"></a>
 </p>
 
 <p align="center">
-<a href="imgs/6.png"><img src="https://raw.githubusercontent.com/i-Saibot/PAEditor/main/imgs/6.png" width="49%" alt="Screenshot 6"></a>
-<a href="imgs/9.png"><img src="https://raw.githubusercontent.com/i-Saibot/PAEditor/main/imgs/9.png" width="49%" alt="Screenshot 9"></a>
+<a href="https://raw.githubusercontent.com/i-Saibot/PAEditor/main/imgs/6.png"><img src="https://raw.githubusercontent.com/i-Saibot/PAEditor/main/imgs/6.png" width="49%" alt="Screenshot 6"></a>
+<a href="https://raw.githubusercontent.com/i-Saibot/PAEditor/main/imgs/9.png"><img src="https://raw.githubusercontent.com/i-Saibot/PAEditor/main/imgs/9.png" width="49%" alt="Screenshot 9"></a>
 </p>
 
 #### Objects
 
 <p align="center">
-<a href="imgs/3.png"><img src="https://raw.githubusercontent.com/i-Saibot/PAEditor/main/imgs/3.png" height="320" alt="Screenshot 3"></a>
-<a href="imgs/4.png"><img src="https://raw.githubusercontent.com/i-Saibot/PAEditor/main/imgs/4.png" height="320" alt="Screenshot 4"></a>
-<a href="imgs/5.png"><img src="https://raw.githubusercontent.com/i-Saibot/PAEditor/main/imgs/5.png" height="320" alt="Screenshot 5"></a>
+<a href="https://raw.githubusercontent.com/i-Saibot/PAEditor/main/imgs/3.png"><img src="https://raw.githubusercontent.com/i-Saibot/PAEditor/main/imgs/3.png" height="320" alt="Screenshot 3"></a>
+<a href="https://raw.githubusercontent.com/i-Saibot/PAEditor/main/imgs/4.png"><img src="https://raw.githubusercontent.com/i-Saibot/PAEditor/main/imgs/4.png" height="320" alt="Screenshot 4"></a>
+<a href="https://raw.githubusercontent.com/i-Saibot/PAEditor/main/imgs/5.png"><img src="https://raw.githubusercontent.com/i-Saibot/PAEditor/main/imgs/5.png" height="320" alt="Screenshot 5"></a>
 </p>
 
 #### Skins
 
 <p align="center">
-<a href="imgs/7.png"><img src="https://raw.githubusercontent.com/i-Saibot/PAEditor/main/imgs/7.png" height="340" alt="Screenshot 7"></a>
-<a href="imgs/8.png"><img src="https://raw.githubusercontent.com/i-Saibot/PAEditor/main/imgs/8.png" height="340" alt="Screenshot 8"></a>
-<a href="imgs/12.png"><img src="https://raw.githubusercontent.com/i-Saibot/PAEditor/main/imgs/12.png" height="340" alt="Screenshot 12"></a>
+<a href="https://raw.githubusercontent.com/i-Saibot/PAEditor/main/imgs/7.png"><img src="https://raw.githubusercontent.com/i-Saibot/PAEditor/main/imgs/7.png" height="340" alt="Screenshot 7"></a>
+<a href="https://raw.githubusercontent.com/i-Saibot/PAEditor/main/imgs/8.png"><img src="https://raw.githubusercontent.com/i-Saibot/PAEditor/main/imgs/8.png" height="340" alt="Screenshot 8"></a>
+<a href="https://raw.githubusercontent.com/i-Saibot/PAEditor/main/imgs/12.png"><img src="https://raw.githubusercontent.com/i-Saibot/PAEditor/main/imgs/12.png" height="340" alt="Screenshot 12"></a>
 </p>
 
 #### Palette, animations, symmetry
 
 <p align="center">
-<a href="imgs/10.png"><img src="https://raw.githubusercontent.com/i-Saibot/PAEditor/main/imgs/10.png" height="230" alt="Screenshot 10"></a>
-<a href="imgs/11.png"><img src="https://raw.githubusercontent.com/i-Saibot/PAEditor/main/imgs/11.png" height="230" alt="Screenshot 11"></a>
-<a href="imgs/13.png"><img src="https://raw.githubusercontent.com/i-Saibot/PAEditor/main/imgs/13.png" height="230" alt="Screenshot 13"></a>
+<a href="https://raw.githubusercontent.com/i-Saibot/PAEditor/main/imgs/10.png"><img src="https://raw.githubusercontent.com/i-Saibot/PAEditor/main/imgs/10.png" height="230" alt="Screenshot 10"></a>
+<a href="https://raw.githubusercontent.com/i-Saibot/PAEditor/main/imgs/11.png"><img src="https://raw.githubusercontent.com/i-Saibot/PAEditor/main/imgs/11.png" height="230" alt="Screenshot 11"></a>
+<a href="https://raw.githubusercontent.com/i-Saibot/PAEditor/main/imgs/13.png"><img src="https://raw.githubusercontent.com/i-Saibot/PAEditor/main/imgs/13.png" height="230" alt="Screenshot 13"></a>
 </p>
 
 #### In game
 
 <p align="center">
-<a href="imgs/14.png"><img src="https://raw.githubusercontent.com/i-Saibot/PAEditor/main/imgs/14.png" width="80%" alt="Screenshot 14: in game"></a>
+<a href="https://raw.githubusercontent.com/i-Saibot/PAEditor/main/imgs/14.png"><img src="https://raw.githubusercontent.com/i-Saibot/PAEditor/main/imgs/14.png" width="80%" alt="Screenshot 14: in game"></a>
 </p>
 
 </details>
