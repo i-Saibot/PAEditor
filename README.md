@@ -98,7 +98,6 @@ models/
 # Option 2: full line, same format as in peds.ide
 20002, myskin2, myskin2, CIVMALE, STAT_STREET_GUY, man, 0, 0, man, 1, 4, PED_TYPE_GEN, VOICE_GEN_MALE01, VOICE_GEN_MALE01
 ```
-
 ---
 
 <details>
@@ -151,7 +150,7 @@ models/
 <br>
 
 <details>
-<summary><b>Old version</b></summary>
+<summary><h2>PAEditor - Old version</h2></summary>
 
 <br>
 
